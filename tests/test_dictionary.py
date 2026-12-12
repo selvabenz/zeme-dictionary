@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 
 from scripts.build_dictionary import build, export_reviewed, glossary_entries, parse_book, words
 from scripts.prepare_app import prepare
+from scripts.prepare_concepts import concepts
 
 TEMP_ROOT = Path(__file__).resolve().parents[1] / '.local' / 'test-tmp'
 TEMP_ROOT.mkdir(parents=True, exist_ok=True)
@@ -92,6 +93,21 @@ class DictionaryTests(unittest.TestCase):
             (root / 'GEN.sfm').write_text('\\id GEN\n\\c 1\n\\v 1 A\n\\v 1 B', encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'Duplicate verse'):
                 build(root, root / 'out')
+
+    def test_concept_prompts_require_upstream_hindi_approval(self):
+        with test_directory() as root:
+            source = root / 'concept.xlf'
+            source.write_text('''<xliff xmlns:sil="software.sil.org"><group id="domain">
+                <sil:guid>domain-id</sil:guid>
+                <trans-unit id="domain_Name" approved="yes"><source>Sky</source><target state="final">आकाश</target></trans-unit>
+                <trans-unit id="domain_Abbr"><source>1.1</source><target state="needs-translation">1.1</target></trans-unit>
+                <group id="domain_Qs"><group id="question">
+                <trans-unit id="question_Q"><source>What is above?</source><target state="needs-translation">What is above?</target></trans-unit>
+                </group></group></group></xliff>''', encoding='utf-8')
+            rows = concepts(source)
+            self.assertEqual(rows[0]['name']['hi'], 'आकाश')
+            self.assertIsNone(rows[0]['prompts'][0]['question']['hi'])
+            self.assertEqual(rows[0]['zeme_matches'], [])
 
 
 if __name__ == '__main__':

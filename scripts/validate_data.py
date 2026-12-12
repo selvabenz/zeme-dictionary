@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from lxml import etree
+from scripts.prepare_concepts import concepts
 
 
 def validate(root: Path = Path('.')) -> dict:
@@ -32,7 +33,12 @@ def validate(root: Path = Path('.')) -> dict:
     audit = json.loads((data / 'audit.json').read_text(encoding='utf-8'))
     if len(entries) != audit['candidate_word_forms']:
         raise ValueError('Audit count does not match bundle')
-    return {'lift_schema': '0.13: valid', 'entries': len(entries), 'example_verses': len(package['verses'])}
+    expected = concepts(root / 'vendor/flex/SemanticDomains.hi-IN.xlf')
+    published = json.loads((root / 'data/review/flex-concepts-en-hi.json').read_text(encoding='utf-8'))
+    if expected != published:
+        raise ValueError('Published FLEx concepts differ from the upstream source extraction')
+    return {'lift_schema': '0.13: valid', 'entries': len(entries), 'example_verses': len(package['verses']),
+            'concept_domains': len(published)}
 
 
 if __name__ == '__main__':

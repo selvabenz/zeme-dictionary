@@ -4,6 +4,8 @@ A Zeme–English–Hindi dictionary project for the Zeme community in Nagaland, 
 
 **Current edition: corpus review preview.** The extracted headwords are word forms, not verified lemmas. English and Hindi definitions are pending Zeme speaker review. This repository must not be represented as a finished trilingual dictionary.
 
+[Download the Android preview APK](https://github.com/selvabenz/zeme-dictionary/releases/download/v0.1.0-preview/zeme-dictionary-0.1.0-preview.apk) · [Download the draft FLEx LIFT lexicon](https://github.com/selvabenz/zeme-dictionary/releases/download/v0.1.0-preview/DRAFT-candidates.lift) · [Release details and checksums](https://github.com/selvabenz/zeme-dictionary/releases/tag/v0.1.0-preview)
+
 ## What is available
 
 - 12,123 draft word forms from 66 Bible books, with frequency and up to three verse references each.
@@ -11,6 +13,7 @@ A Zeme–English–Hindi dictionary project for the Zeme community in Nagaland, 
 - 157 source glossary entries, kept separate because their headwords mix languages.
 - Offline Android search, Bible examples, saved words, and fields for English and Hindi meanings.
 - Repeatable extraction scripts, source SHA-256 hashes, data findings, and automated checks.
+- 1,792 FLEx English/Hindi semantic domains in `data/review/flex-concepts-en-hi.json`, including 1,695 upstream-approved Hindi names and bilingual prompts, with empty Zeme matches for Keyigumpeule Thou to review. The source and its upstream LGPL licence are included in `vendor/flex/`.
 
 The original Bible files stay at `D:\Zeme`. Published derived data is in `data/draft/`. Permission to publish extracted words and Bible examples was confirmed by the project owner on 12 December 2026; see `project.json`. Exact Bible copyright wording and the app publisher remain to be supplied. No general reuse licence is asserted for the Bible text or this repository.
 
@@ -48,6 +51,8 @@ python -m scripts.prepare_app --reviewed .local/reviewed.json
 ```
 
 The exporter requires both English and Hindi definitions and a named reviewer. It rejects unapproved rows and duplicate headwords/IDs. These checks enforce data structure; they cannot establish linguistic correctness. Do not mark machine suggestions as speaker-approved.
+
+Use `data/review/flex-concepts-en-hi.json` alongside this work. It preserves FLEx domain identifiers, English/Hindi domain names and elicitation questions. Only upstream-approved Hindi translations are included; missing translations stay empty. These prompts help elicit and classify Zeme words. They do not automatically provide definitions for the extracted Bible word forms, and the English/Hindi word lists inside each prompt must not be aligned mechanically.
 
 In FLEx, use **File → Import → LIFT Lexicon**. Import `data/draft/DRAFT-candidates.lift` for collection and review, or `.local/release/zeme-dictionary.lift` after approval. Back up an existing project first. Draft entries deliberately have notes rather than fabricated definitions.
 
