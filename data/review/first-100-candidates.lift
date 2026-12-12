@@ -1,0 +1,2903 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lift version="0.13" producer="zeme-dictionary">
+  <entry id="db2136d3-5b24-5649-b091-c422b0310ceb" guid="db2136d3-5b24-5649-b091-c422b0310ceb">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>de</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 28528. References: GEN 1:2, GEN 1:3, GEN 1:4.</text>
+      </form>
+    </note>
+    <sense id="579fbca8-34a3-52ed-9c91-25e1e08c1cde">
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 1:3">
+        <form lang="nzm">
+          <text>Tinggwang, “Peu kebaa petlu,” de ranggai ge kebaa petlu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:4">
+        <form lang="nzm">
+          <text>Tinggwang kebaa de yi kecu ngau lu. Nah Tinggwang kemui gade kebaa de keuntsamdi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="2ad98937-1786-5585-8997-f575de9a19e9" guid="2ad98937-1786-5585-8997-f575de9a19e9">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>nah</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 25852. References: GEN 1:1, GEN 1:2, GEN 1:4.</text>
+      </form>
+    </note>
+    <sense id="ee507b43-4b5a-5950-bb4a-036035abadff">
+      <example source="GEN 1:1">
+        <form lang="nzm">
+          <text>Kendeu dau, Tinggwang tinggimdung nah kideu damgai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 1:4">
+        <form lang="nzm">
+          <text>Tinggwang kebaa de yi kecu ngau lu. Nah Tinggwang kemui gade kebaa de keuntsamdi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b1995aeb-9fdb-5f72-b5ea-21b312ff26da" guid="b1995aeb-9fdb-5f72-b5ea-21b312ff26da">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ge</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 11380. References: GEN 1:3, GEN 1:6, GEN 1:9.</text>
+      </form>
+    </note>
+    <sense id="aaa17229-52fc-5a3a-a97f-a8a62ef74df4">
+      <example source="GEN 1:3">
+        <form lang="nzm">
+          <text>Tinggwang, “Peu kebaa petlu,” de ranggai ge kebaa petlu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:9">
+        <form lang="nzm">
+          <text>Cipaucai Tinggwang, “Ting kangga duidung kebam de peu heni ge ga gwang ngkwa dilu, nah peu kecangh deu petlu,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="e142d244-8c09-5d28-9a71-d55b48bff248" guid="e142d244-8c09-5d28-9a71-d55b48bff248">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>pe</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 11320. References: GEN 1:2, GEN 1:8, GEN 1:13.</text>
+      </form>
+    </note>
+    <sense id="213c748d-1c87-5a59-90e4-2a6e062ff896">
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 1:8">
+        <form lang="nzm">
+          <text>Tinggwang tingkam de “ting” de qulu. Tinghegi cang gwangdi nah tingcang gwanglu, cide lang pe kena benai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:13">
+        <form lang="nzm">
+          <text>Tinghegi cang gwangdi nah tingcang gwanglu, cide lang pe kecum benai.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="f2ba9ef2-17c7-5dea-b41a-026ae6a12ac3" guid="f2ba9ef2-17c7-5dea-b41a-026ae6a12ac3">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>penui</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 11129. References: GEN 6:1, GEN 6:2, GEN 6:3.</text>
+      </form>
+    </note>
+    <sense id="f14d948b-46bf-55ac-bca8-8c04fb53a7cf">
+      <example source="GEN 6:1">
+        <form lang="nzm">
+          <text>Minadung kideu ga lungh hing petlu nah penui napuimedung lungh luge,</text>
+        </form>
+      </example>
+      <example source="GEN 6:2">
+        <form lang="nzm">
+          <text>Tinggwang namedung mina napuidung hezuyi kecu ngau lwe penui suibe de penui naulu.</text>
+        </form>
+      </example>
+      <example source="GEN 6:3">
+        <form lang="nzm">
+          <text>RAMPAUBE rang eh, “A rabe mina da kelunghta la si lakta, kedanemene penui au tsaidi kerame lu; penui teilungzie mmi 120 dizie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="35691a71-724d-52f2-809c-c445cc90d871" guid="35691a71-724d-52f2-809c-c445cc90d871">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>eh</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 10857. References: GEN 1:6, GEN 1:11, GEN 1:14.</text>
+      </form>
+    </note>
+    <sense id="dd3a5089-3de0-5d74-9f74-04727859fb2a">
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:11">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu kideube de tsehei kemdiak lungh pet lu: mabang petsi leuh petlu keladung nah matsi bang petsi buihlu keladung, petsi ga peleuh kebambe, cidungde ket ket kecu kenzwabe riep gade.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:14">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu ting ga tingkam ga kebaadung pet eh tingmui gade tingba keuntsam dilu, nah peu kebaadung de de peting pehidung, tingbaziedung, nah tingkumdung ziemne marehi ge lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="28cc819a-7fca-5419-83d3-66de7e1a5a8f" guid="28cc819a-7fca-5419-83d3-66de7e1a5a8f">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ga</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 10592. References: GEN 1:2, GEN 1:9, GEN 1:11.</text>
+      </form>
+    </note>
+    <sense id="8ddda8b4-f653-55f9-896e-28ce794150b3">
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 1:9">
+        <form lang="nzm">
+          <text>Cipaucai Tinggwang, “Ting kangga duidung kebam de peu heni ge ga gwang ngkwa dilu, nah peu kecangh deu petlu,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:11">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu kideube de tsehei kemdiak lungh pet lu: mabang petsi leuh petlu keladung nah matsi bang petsi buihlu keladung, petsi ga peleuh kebambe, cidungde ket ket kecu kenzwabe riep gade.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="4a75d77e-c867-5202-9392-bfda282e9ff2" guid="4a75d77e-c867-5202-9392-bfda282e9ff2">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>pa</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 9850. References: GEN 1:5, GEN 1:10, GEN 1:16.</text>
+      </form>
+    </note>
+    <sense id="1064217a-a3ea-5447-8d05-abe0818951f4">
+      <example source="GEN 1:5">
+        <form lang="nzm">
+          <text>Tinggwang kebaa zi msiak pwa “tingba” qulu nah pa kemui de de “tingmui” qulu. Tinghegi cang gwangdi nah tingcang gwanglu, cide raitu benai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:10">
+        <form lang="nzm">
+          <text>Tinggwang kecangh deu de de “kideu” lie qulu, nah pa duidung gwang ngkwa kelu de de “jaaididung” lie qulu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:16">
+        <form lang="nzm">
+          <text>Tinggwang kebaa kedi kena teilu—kebaa diki kecu de peu tingba reu di kera, nah kebaa ceuki kecu de peu tingmui reu di kera. Pa heghidung de teilu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="17639c7c-c9c7-5b64-b741-467cb44787b8" guid="17639c7c-c9c7-5b64-b741-467cb44787b8">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ih</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 9013. References: GEN 1:29, GEN 1:30, GEN 2:18.</text>
+      </form>
+    </note>
+    <sense id="991c15c6-ace4-57bb-9268-b70102950e41">
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+      <example source="GEN 1:30">
+        <form lang="nzm">
+          <text>Nah kideu ga renaam kaune pelane, tinggimdung ruine leune, nah kideu ga bwakela leune, nah kering cuingi kebam kau leune ziemne taktyei tei kera Ih tsehei kemdiak bang leune peu dida.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:18">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang rang eh, “Minabe pekatei kebam yi ma. Ih pecu kenghabe pe ziemne petau ge teibeu zie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="966ff513-7cda-587a-adce-197d42fc4fb1" guid="966ff513-7cda-587a-adce-197d42fc4fb1">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>gade</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 8686. References: GEN 1:4, GEN 1:6, GEN 1:7.</text>
+      </form>
+    </note>
+    <sense id="8688d626-38b2-50be-b1f9-74687f280500">
+      <example source="GEN 1:4">
+        <form lang="nzm">
+          <text>Tinggwang kebaa de yi kecu ngau lu. Nah Tinggwang kemui gade kebaa de keuntsamdi.</text>
+        </form>
+      </example>
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:7">
+        <form lang="nzm">
+          <text>Tinggwang tingkam teilu, nah duidung tingkam kangle kebam de gade duidung tingkam reule kebam de keuntsamdi. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="9b8768f3-464b-5e27-a13c-92dcb0d37db1" guid="9b8768f3-464b-5e27-a13c-92dcb0d37db1">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>tei</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 8628. References: GEN 1:26, GEN 1:30, GEN 1:31.</text>
+      </form>
+    </note>
+    <sense id="5e7220fe-addf-540d-aa02-389109e52fe1">
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:30">
+        <form lang="nzm">
+          <text>Nah kideu ga renaam kaune pelane, tinggimdung ruine leune, nah kideu ga bwakela leune, nah kering cuingi kebam kau leune ziemne taktyei tei kera Ih tsehei kemdiak bang leune peu dida.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:31">
+        <form lang="nzm">
+          <text>Tinggwang pa tei kelu leune piegai, ge ainei, cide yi sütdi. Cidau tinghegi cang gwangdi nah tingcang gwanglu, cide lang pe herok benai.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="5b171538-dd06-5071-85b3-e51b42ce596a" guid="5b171538-dd06-5071-85b3-e51b42ce596a">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>zie</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 7423. References: GEN 1:29, GEN 2:17, GEN 2:18.</text>
+      </form>
+    </note>
+    <sense id="19e38451-c62b-5f7d-9a10-4fe7c907d654">
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+      <example source="GEN 2:17">
+        <form lang="nzm">
+          <text>dede keyi kesia maci peu kela bang de gade nang tyei gailak, kedanemene nang cide gade tyei kelu benai, nang tsai bi zie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:18">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang rang eh, “Minabe pekatei kebam yi ma. Ih pecu kenghabe pe ziemne petau ge teibeu zie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b3e261ca-1c4f-5228-bdd5-53c70022ab07" guid="b3e261ca-1c4f-5228-bdd5-53c70022ab07">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>rampaube</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 7284. References: GEN 2:4, GEN 2:5, GEN 2:7.</text>
+      </form>
+    </note>
+    <sense id="dc5e842b-4bd4-5e55-9969-2c17f785e13e">
+      <example source="GEN 2:4">
+        <form lang="nzm">
+          <text>Aidungde tinggimdung nah kideu dam gwang kelu ha, RAMPAUBE Tinggwang tinggimdung nah kideube tei kelu benai,</text>
+        </form>
+      </example>
+      <example source="GEN 2:5">
+        <form lang="nzm">
+          <text>kideu ga tsingbang gede lungh cu mereu, nah luh ga mabang gede pwakcuh mereu, kedanemene RAMPAUBE Tinggwang kideu reu ga peu tingrui gai mereu kecune, nah migede hangdeube tatyei kera bam kemakne.</text>
+        </form>
+      </example>
+      <example source="GEN 2:7">
+        <form lang="nzm">
+          <text>Nah RAMPAUBE Tinggwang hangdeu ga tangdei gade mina gede teilu, nah pe ngkieki gage kering cuingi ngngi gai beu, ge minabe ring cuhlu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="881ba07c-dbad-55b0-bc26-bd5794283c22" guid="881ba07c-dbad-55b0-bc26-bd5794283c22">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>nnui</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 6557. References: GEN 9:2, GEN 9:3, GEN 9:4.</text>
+      </form>
+    </note>
+    <sense id="498510b5-e4dd-5498-9125-d946e3d83354">
+      <example source="GEN 9:2">
+        <form lang="nzm">
+          <text>Kideu ga ring kela makaune pelane, ting ga nruine pelane, hangdeu ga bwa kela pelane, nah jaaidi ga hekadung pelane nnuide hing eh lungh zie. Penuide nnui kengking kangga ge kaibeu dida.</text>
+        </form>
+      </example>
+      <example source="GEN 9:3">
+        <form lang="nzm">
+          <text>Ring eh nlai kebam pelane nnui ziemne taktyei zie. Mabang kemdiakdung Ih nnuide kepeu nzwa, cu Ih ma pelane taktyei tei kera nnuide peu la.</text>
+        </form>
+      </example>
+      <example source="GEN 9:4">
+        <form lang="nzm">
+          <text>Dede nnui heteih pe keringria kebambe tyei lak—cide cai pejai kebambe.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="23aee4ba-044d-5447-98fd-abe6f2f871e3" guid="23aee4ba-044d-5447-98fd-abe6f2f871e3">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>n</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 5595. References: GEN 3:10, GEN 3:14, GEN 3:15.</text>
+      </form>
+    </note>
+    <sense id="149ebea4-f7b3-55f9-aa0a-8688d3684c85">
+      <example source="GEN 3:10">
+        <form lang="nzm">
+          <text>Ge minabe rang eh, “Ih hegurie ga n kwa siu, nah Ih au ngngi di, kedanemene Ih paaula kebam ne; cine Ih mbaidi.”</text>
+        </form>
+      </example>
+      <example source="GEN 3:14">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang henei dade cu, “Nang aide tei kedine, makaune pelane kakde nah luh ga teikuu pelane kakde nang rünne reset pung zie. Nang n za le lia zie, nah n teilung pelane nang tangdei tyei zie.</text>
+        </form>
+      </example>
+      <example source="GEN 3:15">
+        <form lang="nzm">
+          <text>Ih mipui nnai kakga ge kengaurau kera kaigai zie, nah pe name nah n name kakga. Pa ne n peu teipang zie, nah nang pe pideu nsau zie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="f51eb36e-7ac3-5e5d-9edb-c19a39611d99" guid="f51eb36e-7ac3-5e5d-9edb-c19a39611d99">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>a</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 5464. References: GEN 2:23, GEN 4:9, GEN 4:13.</text>
+      </form>
+    </note>
+    <sense id="720edf58-a797-5cb8-b91c-dbe42eb8cf3e">
+      <example source="GEN 2:23">
+        <form lang="nzm">
+          <text>Ge minabe cu, “Kamtube, aide au pera a ra, nah pe teih a teih. Pecu ‘mipui’ de qu zie, kedanemene pecu au mipeibe dade keu mpet kelune.”</text>
+        </form>
+      </example>
+      <example source="GEN 4:9">
+        <form lang="nzm">
+          <text>Ge RAMPAUBE Cain de keteu, “Daiga n sinabe Abel la no?” Pa cu, “Ih ci ma. Ih a sinabe de kekwabe ni?” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 4:13">
+        <form lang="nzm">
+          <text>Cain RAMPAUBE dade cu, “A saja au Ih punglu kera hung zu dida.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b6123353-497d-5844-a24b-ccf477e1b3f7" guid="b6123353-497d-5844-a24b-ccf477e1b3f7">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>peu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 5417. References: GEN 1:3, GEN 1:6, GEN 1:9.</text>
+      </form>
+    </note>
+    <sense id="147acb89-a44d-5206-90bd-1248124ffb01">
+      <example source="GEN 1:3">
+        <form lang="nzm">
+          <text>Tinggwang, “Peu kebaa petlu,” de ranggai ge kebaa petlu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:9">
+        <form lang="nzm">
+          <text>Cipaucai Tinggwang, “Ting kangga duidung kebam de peu heni ge ga gwang ngkwa dilu, nah peu kecangh deu petlu,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="1c66bd0c-0b53-528a-8091-f9c10bcd3dcd" guid="1c66bd0c-0b53-528a-8091-f9c10bcd3dcd">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>nang</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 5219. References: GEN 2:16, GEN 2:17, GEN 3:1.</text>
+      </form>
+    </note>
+    <sense id="d5962839-c931-5fa3-8bc3-a460fe9d7aac">
+      <example source="GEN 2:16">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe dage sam kaibeu eh, “Nang hegurie ga tsingbang keheibe gade tyei lubui;</text>
+        </form>
+      </example>
+      <example source="GEN 2:17">
+        <form lang="nzm">
+          <text>dede keyi kesia maci peu kela bang de gade nang tyei gailak, kedanemene nang cide gade tyei kelu benai, nang tsai bi zie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 3:1">
+        <form lang="nzm">
+          <text>Henei ne RAMPAUBE Tinggwang hangdeu ga makaune tei kegaidung kakde mriaktube. Pa mipuibe dade cu, “Tinggwang, ‘Nang hegurie ga tsingbang keheibe tsi de tyei so’ de rang kesang de ni?” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="195afdcb-c8bb-5266-9fd0-ba6d6f6bd46f" guid="195afdcb-c8bb-5266-9fd0-ba6d6f6bd46f">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>au</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 4799. References: GEN 2:12, GEN 2:23, GEN 3:10.</text>
+      </form>
+    </note>
+    <sense id="4d342302-9613-506e-8839-851f4b4755d1">
+      <example source="GEN 2:12">
+        <form lang="nzm">
+          <text>Cipau deu de gu kechak au yi; cika bdellium nah onyx taktsu de bamla.</text>
+        </form>
+      </example>
+      <example source="GEN 2:23">
+        <form lang="nzm">
+          <text>Ge minabe cu, “Kamtube, aide au pera a ra, nah pe teih a teih. Pecu ‘mipui’ de qu zie, kedanemene pecu au mipeibe dade keu mpet kelune.”</text>
+        </form>
+      </example>
+      <example source="GEN 3:10">
+        <form lang="nzm">
+          <text>Ge minabe rang eh, “Ih hegurie ga n kwa siu, nah Ih au ngngi di, kedanemene Ih paaula kebam ne; cine Ih mbaidi.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="9559ae67-e157-5f5e-8c62-1877bf9ef3ca" guid="9559ae67-e157-5f5e-8c62-1877bf9ef3ca">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dede</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 4786. References: GEN 2:6, GEN 2:17, GEN 2:20.</text>
+      </form>
+    </note>
+    <sense id="d25fbb60-ec98-5f44-b50a-08e51e9e21f1">
+      <example source="GEN 2:6">
+        <form lang="nzm">
+          <text>Dede mwangzui ge hangdeu gade hang eh hangdeu pelane reu hetau hwalu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:17">
+        <form lang="nzm">
+          <text>dede keyi kesia maci peu kela bang de gade nang tyei gailak, kedanemene nang cide gade tyei kelu benai, nang tsai bi zie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:20">
+        <form lang="nzm">
+          <text>Minabe kauruine pelane, ting ga nruinedung pelane, nah hangdeu ga makaune pelane zi msiaklu. Dede minabe de kenghabe pe ziemne petau ge de ngau luma.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="9fb9ab50-f269-58c6-b9b2-5ee322da4363" guid="9fb9ab50-f269-58c6-b9b2-5ee322da4363">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>bam</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 4753. References: GEN 1:2, GEN 1:6, GEN 1:29.</text>
+      </form>
+    </note>
+    <sense id="aa567356-9f63-5efb-917b-50c1b90ffc19">
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="17fd56d1-e335-5f77-8715-7f75cf215989" guid="17fd56d1-e335-5f77-8715-7f75cf215989">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>tinggwang</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 4684. References: GEN 1:1, GEN 1:2, GEN 1:3.</text>
+      </form>
+    </note>
+    <sense id="224d0d62-5439-5962-86f5-1d0821b7071d">
+      <example source="GEN 1:1">
+        <form lang="nzm">
+          <text>Kendeu dau, Tinggwang tinggimdung nah kideu damgai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 1:3">
+        <form lang="nzm">
+          <text>Tinggwang, “Peu kebaa petlu,” de ranggai ge kebaa petlu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="3d5fe69e-7fac-50e6-b8ff-8d6706395414" guid="3d5fe69e-7fac-50e6-b8ff-8d6706395414">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>pelane</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 4374. References: GEN 1:26, GEN 1:28, GEN 1:29.</text>
+      </form>
+    </note>
+    <sense id="31e2350a-c3e2-52d0-a337-feef4eba06c2">
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:28">
+        <form lang="nzm">
+          <text>Nah Tinggwang penaide samlam beu eh penai dade, “Lunghyi lu, nah lungh hinglu. Kideube lungh puihlu, nah cide gumlu. Jaaidi ga hekadung reu, ting ga nruinedung reu, nah kideu reu ga nlai kela kering kaune pelane reu kengking teulu,” de ranggai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="98c92fcc-3eaa-5089-883e-3f616a0a0d38" guid="98c92fcc-3eaa-5089-883e-3f616a0a0d38">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>pecu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 4320. References: GEN 1:27, GEN 2:15, GEN 2:18.</text>
+      </form>
+    </note>
+    <sense id="9a8b1b76-6f03-5290-b3a8-15ede6d7efdb">
+      <example source="GEN 1:27">
+        <form lang="nzm">
+          <text>Cine Tinggwang mina de pe rehi nzwa damlu, Tinggwang rehi nzwa pa pecu damlu. Pa penaide mipei nah mipui damlu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:15">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe de ngngwa lu delwe pecu Eden gurie gage kailu, cide tatyei nah kwa kerane.</text>
+        </form>
+      </example>
+      <example source="GEN 2:18">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang rang eh, “Minabe pekatei kebam yi ma. Ih pecu kenghabe pe ziemne petau ge teibeu zie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="7be85733-1aa1-5af1-be8f-e86bce8ead32" guid="7be85733-1aa1-5af1-be8f-e86bce8ead32">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ziemne</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 4198. References: GEN 1:14, GEN 1:29, GEN 1:30.</text>
+      </form>
+    </note>
+    <sense id="18816770-3f7f-58d9-9722-5d1c000c2425">
+      <example source="GEN 1:14">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu ting ga tingkam ga kebaadung pet eh tingmui gade tingba keuntsam dilu, nah peu kebaadung de de peting pehidung, tingbaziedung, nah tingkumdung ziemne marehi ge lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+      <example source="GEN 1:30">
+        <form lang="nzm">
+          <text>Nah kideu ga renaam kaune pelane, tinggimdung ruine leune, nah kideu ga bwakela leune, nah kering cuingi kebam kau leune ziemne taktyei tei kera Ih tsehei kemdiak bang leune peu dida.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="bff5b065-9844-52a1-bf57-fe2519c4b2d3" guid="bff5b065-9844-52a1-bf57-fe2519c4b2d3">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kera</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3915. References: GEN 1:16, GEN 1:18, GEN 1:30.</text>
+      </form>
+    </note>
+    <sense id="fd72bc2b-708e-53f5-913b-806f6687ecc3">
+      <example source="GEN 1:16">
+        <form lang="nzm">
+          <text>Tinggwang kebaa kedi kena teilu—kebaa diki kecu de peu tingba reu di kera, nah kebaa ceuki kecu de peu tingmui reu di kera. Pa heghidung de teilu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:18">
+        <form lang="nzm">
+          <text>peu tingba reu nah tingmui reu di kera, nah kemui gade peu kebaa de keuntsam di kerane. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:30">
+        <form lang="nzm">
+          <text>Nah kideu ga renaam kaune pelane, tinggimdung ruine leune, nah kideu ga bwakela leune, nah kering cuingi kebam kau leune ziemne taktyei tei kera Ih tsehei kemdiak bang leune peu dida.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="334e60fa-2140-55d1-828a-8b91de3c1a5a" guid="334e60fa-2140-55d1-828a-8b91de3c1a5a">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>cide</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3902. References: GEN 1:5, GEN 1:6, GEN 1:7.</text>
+      </form>
+    </note>
+    <sense id="3b97e876-4ede-5b3d-817d-4c09d9f2954f">
+      <example source="GEN 1:5">
+        <form lang="nzm">
+          <text>Tinggwang kebaa zi msiak pwa “tingba” qulu nah pa kemui de de “tingmui” qulu. Tinghegi cang gwangdi nah tingcang gwanglu, cide raitu benai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:7">
+        <form lang="nzm">
+          <text>Tinggwang tingkam teilu, nah duidung tingkam kangle kebam de gade duidung tingkam reule kebam de keuntsamdi. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="fef26024-d23e-5a29-9cdb-467761482a3c" guid="fef26024-d23e-5a29-9cdb-467761482a3c">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dage</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3855. References: GEN 2:16, GEN 3:2, GEN 3:13.</text>
+      </form>
+    </note>
+    <sense id="290d6bfd-eaa0-503a-b3eb-7e0191e0ef18">
+      <example source="GEN 2:16">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe dage sam kaibeu eh, “Nang hegurie ga tsingbang keheibe gade tyei lubui;</text>
+        </form>
+      </example>
+      <example source="GEN 3:2">
+        <form lang="nzm">
+          <text>Mipuibe henei dage rang eh, “Anai hegurie ga tsingbangdung gade matsi tyei lubui,</text>
+        </form>
+      </example>
+      <example source="GEN 3:13">
+        <form lang="nzm">
+          <text>Ge RAMPAUBE Tinggwang mipuibe dage rang eh, “Nang daitei di deno?” Ge Mipuibe, “Henei ne acu cwadi eh Ih cide tyei dida,” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="0dcba747-35f4-5142-a79d-27c2cbc27ab5" guid="0dcba747-35f4-5142-a79d-27c2cbc27ab5">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>gwang</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3852. References: GEN 1:9, GEN 1:10, GEN 2:4.</text>
+      </form>
+    </note>
+    <sense id="025ed415-0396-51d9-8352-cf2a1180a65f">
+      <example source="GEN 1:9">
+        <form lang="nzm">
+          <text>Cipaucai Tinggwang, “Ting kangga duidung kebam de peu heni ge ga gwang ngkwa dilu, nah peu kecangh deu petlu,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:10">
+        <form lang="nzm">
+          <text>Tinggwang kecangh deu de de “kideu” lie qulu, nah pa duidung gwang ngkwa kelu de de “jaaididung” lie qulu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:4">
+        <form lang="nzm">
+          <text>Aidungde tinggimdung nah kideu dam gwang kelu ha, RAMPAUBE Tinggwang tinggimdung nah kideube tei kelu benai,</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="712e4335-557a-5b1d-a289-e68cb24fb041" guid="712e4335-557a-5b1d-a289-e68cb24fb041">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kedanemene</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3722. References: GEN 2:3, GEN 2:5, GEN 2:17.</text>
+      </form>
+    </note>
+    <sense id="7d59dc95-42d9-5a3b-94ea-1dcbbae7f1e8">
+      <example source="GEN 2:3">
+        <form lang="nzm">
+          <text>Tinggwang lang henane benai de samlam gai delwe cide tei mcilu, kedanemene cipau nai pa dam kegai pe bata leune gade mtak kelune.</text>
+        </form>
+      </example>
+      <example source="GEN 2:5">
+        <form lang="nzm">
+          <text>kideu ga tsingbang gede lungh cu mereu, nah luh ga mabang gede pwakcuh mereu, kedanemene RAMPAUBE Tinggwang kideu reu ga peu tingrui gai mereu kecune, nah migede hangdeube tatyei kera bam kemakne.</text>
+        </form>
+      </example>
+      <example source="GEN 2:17">
+        <form lang="nzm">
+          <text>dede keyi kesia maci peu kela bang de gade nang tyei gailak, kedanemene nang cide gade tyei kelu benai, nang tsai bi zie,” debeu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="2896a5f8-5d12-548b-b9ab-bbd02df58d25" guid="2896a5f8-5d12-548b-b9ab-bbd02df58d25">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>gage</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3607. References: GEN 1:17, GEN 2:7, GEN 2:8.</text>
+      </form>
+    </note>
+    <sense id="24c354f8-851c-50e3-b2f1-ce0eb2cb91c2">
+      <example source="GEN 1:17">
+        <form lang="nzm">
+          <text>Tinggwang peu kideu reu baalu kerane cidungde pwa ting gage kailu,</text>
+        </form>
+      </example>
+      <example source="GEN 2:7">
+        <form lang="nzm">
+          <text>Nah RAMPAUBE Tinggwang hangdeu ga tangdei gade mina gede teilu, nah pe ngkieki gage kering cuingi ngngi gai beu, ge minabe ring cuhlu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:8">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang tingbangle bie Eden gage hegurie ge teilu, delwe pa teikelu minabe de pa cika ge kailu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="dcd8827c-3be2-5dec-b1cd-73dc546ef61d" guid="dcd8827c-3be2-5dec-b1cd-73dc546ef61d">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>anui</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3505. References: GEN 1:26, GEN 3:22, GEN 5:29.</text>
+      </form>
+    </note>
+    <sense id="94bd5d01-94c8-55b7-becb-888181233229">
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 3:22">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang cu, “Ainei, minabe cu au keyi kesia ci eh anui nzwa hangge dida. Cine cu pecu peu pe ba ketwa pet eh kering tsingbang gade keulwe cide tyei kerabe ma, nah peu ring lamui kerabe ma.”</text>
+        </form>
+      </example>
+      <example source="GEN 5:29">
+        <form lang="nzm">
+          <text>Pa pezi Noah msiaklu eh cu, “RAMPAUBE reset kegai deu gade, hena aide anui ta nah anui bata kehung gade anuide kerelui teugwang beu zie da.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="6769e758-04f9-5a9a-b214-fd7238a1bc7f" guid="6769e758-04f9-5a9a-b214-fd7238a1bc7f">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>nzwa</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3418. References: GEN 1:26, GEN 1:27, GEN 3:5.</text>
+      </form>
+    </note>
+    <sense id="f8c6727a-1c4a-5689-8abe-6ce285f7af72">
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:27">
+        <form lang="nzm">
+          <text>Cine Tinggwang mina de pe rehi nzwa damlu, Tinggwang rehi nzwa pa pecu damlu. Pa penaide mipei nah mipui damlu.</text>
+        </form>
+      </example>
+      <example source="GEN 3:5">
+        <form lang="nzm">
+          <text>Kedanemene nnai cide tyei kelu benai gade nnai miak mrakdi zie, nah nnai Tinggwang nzwa, keyi kesia ci di zie kecu Tinggwang cibam kecune,” debeu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="4f414695-5705-5406-b45c-9363c9758b0a" guid="4f414695-5705-5406-b45c-9363c9758b0a">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>da</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3328. References: GEN 2:11, GEN 2:19, GEN 2:22.</text>
+      </form>
+    </note>
+    <sense id="6539b1ac-d225-5384-8f3a-1f675586b568">
+      <example source="GEN 2:11">
+        <form lang="nzm">
+          <text>Kereuki keraibe zi cai Pishon. Cide kechak kebam Havilah deu pelane lwa twagwa kebam de da.</text>
+        </form>
+      </example>
+      <example source="GEN 2:19">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang tangdei le luh ga makaune pelane nah ting ga nruine leune teigai. Delwe pa cidungde zi dai msiak beu ziebi pie eh cidungde minabe da ngngwa gwang beu. Minabe kering kaune ket ket kecu zi msiak kebeu keheibe, cide pe zidi.</text>
+        </form>
+      </example>
+      <example source="GEN 2:22">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe dade hetura keu kelu de le pa mipui ge de teilu delwe minabe da pecu ngngwa gwang beu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="77563e5b-a872-5b81-8192-afb0ed49b5b8" guid="77563e5b-a872-5b81-8192-afb0ed49b5b8">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kebam</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3237. References: GEN 1:7, GEN 1:9, GEN 1:21.</text>
+      </form>
+    </note>
+    <sense id="4d34c959-3283-56a5-948f-9f59f534a521">
+      <example source="GEN 1:7">
+        <form lang="nzm">
+          <text>Tinggwang tingkam teilu, nah duidung tingkam kangle kebam de gade duidung tingkam reule kebam de keuntsamdi. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:9">
+        <form lang="nzm">
+          <text>Cipaucai Tinggwang, “Ting kangga duidung kebam de peu heni ge ga gwang ngkwa dilu, nah peu kecangh deu petlu,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:21">
+        <form lang="nzm">
+          <text>Cine Tinggwang jaaidi kaune kedidung, nah dui ga puih kebam nlai kela kering kaune leune, cidungde kenzwabe riep teilu, nah nruine pe hesiu kepungbe, cidungde kenzwabe riep teilu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="5bba85dc-ffd5-5e22-8eac-a4a417427dc6" guid="5bba85dc-ffd5-5e22-8eac-a4a417427dc6">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>rang</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3232. References: GEN 1:6, GEN 1:11, GEN 1:14.</text>
+      </form>
+    </note>
+    <sense id="85d9b975-5a11-5988-ba03-84fbac5083a6">
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:11">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu kideube de tsehei kemdiak lungh pet lu: mabang petsi leuh petlu keladung nah matsi bang petsi buihlu keladung, petsi ga peleuh kebambe, cidungde ket ket kecu kenzwabe riep gade.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:14">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu ting ga tingkam ga kebaadung pet eh tingmui gade tingba keuntsam dilu, nah peu kebaadung de de peting pehidung, tingbaziedung, nah tingkumdung ziemne marehi ge lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="7f0139f4-f0f2-505d-8be9-fb637c708dff" guid="7f0139f4-f0f2-505d-8be9-fb637c708dff">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>lu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3228. References: GEN 1:4, GEN 1:6, GEN 1:7.</text>
+      </form>
+    </note>
+    <sense id="75ea9f25-4522-5ca4-9de1-e31df706aa4f">
+      <example source="GEN 1:4">
+        <form lang="nzm">
+          <text>Tinggwang kebaa de yi kecu ngau lu. Nah Tinggwang kemui gade kebaa de keuntsamdi.</text>
+        </form>
+      </example>
+      <example source="GEN 1:6">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu duidung kakga tingkam ge bam lu, nah peu cide de duidung de gade duidung de keutsam dilu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:7">
+        <form lang="nzm">
+          <text>Tinggwang tingkam teilu, nah duidung tingkam kangle kebam de gade duidung tingkam reule kebam de keuntsamdi. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="75e10c78-5f86-5f6e-899e-c05056f898d9" guid="75e10c78-5f86-5f6e-899e-c05056f898d9">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ngngwa</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3210. References: GEN 2:15, GEN 2:19, GEN 2:22.</text>
+      </form>
+    </note>
+    <sense id="2dcc9780-28e8-5258-bae5-f1cc4df9b027">
+      <example source="GEN 2:15">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe de ngngwa lu delwe pecu Eden gurie gage kailu, cide tatyei nah kwa kerane.</text>
+        </form>
+      </example>
+      <example source="GEN 2:19">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang tangdei le luh ga makaune pelane nah ting ga nruine leune teigai. Delwe pa cidungde zi dai msiak beu ziebi pie eh cidungde minabe da ngngwa gwang beu. Minabe kering kaune ket ket kecu zi msiak kebeu keheibe, cide pe zidi.</text>
+        </form>
+      </example>
+      <example source="GEN 2:22">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe dade hetura keu kelu de le pa mipui ge de teilu delwe minabe da pecu ngngwa gwang beu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="a33b7021-d8a5-5b44-9cad-6cf528ed2d44" guid="a33b7021-d8a5-5b44-9cad-6cf528ed2d44">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>mina</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 3040. References: GEN 1:26, GEN 1:27, GEN 2:7.</text>
+      </form>
+    </note>
+    <sense id="97b06659-975a-5fde-ab0b-f770e4f7d225">
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:27">
+        <form lang="nzm">
+          <text>Cine Tinggwang mina de pe rehi nzwa damlu, Tinggwang rehi nzwa pa pecu damlu. Pa penaide mipei nah mipui damlu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:7">
+        <form lang="nzm">
+          <text>Nah RAMPAUBE Tinggwang hangdeu ga tangdei gade mina gede teilu, nah pe ngkieki gage kering cuingi ngngi gai beu, ge minabe ring cuhlu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="8a739a7d-5052-529c-89a9-57999c886b81" guid="8a739a7d-5052-529c-89a9-57999c886b81">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dizie</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2979. References: GEN 2:24, GEN 3:16, GEN 3:19.</text>
+      </form>
+    </note>
+    <sense id="19b172cb-8a5b-5eff-8700-25b242b04dc8">
+      <example source="GEN 2:24">
+        <form lang="nzm">
+          <text>Ciziemne mipei ge pe pui pe pei de gidi eh pa pe nau de ngngwa ket tei dizie, nah penai ngngwa teih ge dizie.</text>
+        </form>
+      </example>
+      <example source="GEN 3:16">
+        <form lang="nzm">
+          <text>Pa mipui dade, “Nang hena nna kecu dau Ih n rei tei ngkiee beu zie; iciu eh nang keherei eh hena nna luzie. Nang n nahpei de hengim lazie, dede pa n reu dizie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 3:19">
+        <form lang="nzm">
+          <text>Nang n zu nlop duile n pok peei tyei zie, nang hangdeu ga cailigwang dai kemaktane, kedanemene ncu cikade teilu. Tangdei le ncu teilu, nah nang tangdei mmi dai dizie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="65936672-1bb7-53aa-a77f-af066a09797d" guid="65936672-1bb7-53aa-a77f-af066a09797d">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>penuide</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2823. References: GEN 1:26, GEN 6:7, GEN 6:13.</text>
+      </form>
+    </note>
+    <sense id="b2cdb163-f29d-576a-92e6-e3215e38f9c4">
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 6:7">
+        <form lang="nzm">
+          <text>Cine RAMPAUBE cu, “Ih kideu reu mina Ih damkegai mina de tei nggah dizie; mina nah makaune kedidung de, nah bwa kela kaunedung nah tinggim ruinedung de de, kedanemene Ih penuide tei kegai nnung tadi delu,” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 6:13">
+        <form lang="nzm">
+          <text>Tinggwang Noah dade, “Ih mina pelane de peu penlih di kera mning luda, kedanemene penui ziemne kideube zaisiet le puihpung kedine. Ainei, Ih kideube de si eh penuide ngkapdi zie da.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b1ebf2b8-b0c6-5fc4-85d3-84a95204611e" guid="b1ebf2b8-b0c6-5fc4-85d3-84a95204611e">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kecu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2803. References: GEN 1:4, GEN 1:10, GEN 1:11.</text>
+      </form>
+    </note>
+    <sense id="dc0cf3a6-f4c6-5ac4-962b-7fdaf6d2c626">
+      <example source="GEN 1:4">
+        <form lang="nzm">
+          <text>Tinggwang kebaa de yi kecu ngau lu. Nah Tinggwang kemui gade kebaa de keuntsamdi.</text>
+        </form>
+      </example>
+      <example source="GEN 1:10">
+        <form lang="nzm">
+          <text>Tinggwang kecangh deu de de “kideu” lie qulu, nah pa duidung gwang ngkwa kelu de de “jaaididung” lie qulu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:11">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu kideube de tsehei kemdiak lungh pet lu: mabang petsi leuh petlu keladung nah matsi bang petsi buihlu keladung, petsi ga peleuh kebambe, cidungde ket ket kecu kenzwabe riep gade.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="efb6fcb2-6ee9-5e78-9f39-308ef3ab0e2c" guid="efb6fcb2-6ee9-5e78-9f39-308ef3ab0e2c">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>acu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2752. References: GEN 3:12, GEN 3:13, GEN 4:14.</text>
+      </form>
+    </note>
+    <sense id="42577553-ba55-5623-9e13-f4a226b038f8">
+      <example source="GEN 3:12">
+        <form lang="nzm">
+          <text>Minabe cu, “Nang acu ngngwa la kera kepeu mipui de, pa ne tsingbang de gade acu matsi peu, nah Ih tyei dida,” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 3:13">
+        <form lang="nzm">
+          <text>Ge RAMPAUBE Tinggwang mipuibe dage rang eh, “Nang daitei di deno?” Ge Mipuibe, “Henei ne acu cwadi eh Ih cide tyei dida,” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 4:14">
+        <form lang="nzm">
+          <text>Ainei, nang henai hangdeube gade acu gwagi dida, nah acu n dwaga de hebaidi zie da. Ih au kideu ga pak kelame ge nah rwapwa kelame ge dizie da, nah acu ngau kelu keheibe de acu teitsetdi zie da,” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="e9ca50e0-e926-51cb-ada5-4624a44a0fb9" guid="e9ca50e0-e926-51cb-ada5-4624a44a0fb9">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ma</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2739. References: GEN 2:18, GEN 3:22, GEN 4:9.</text>
+      </form>
+    </note>
+    <sense id="93fb44fd-9d83-55da-88fa-bec17429cf84">
+      <example source="GEN 2:18">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang rang eh, “Minabe pekatei kebam yi ma. Ih pecu kenghabe pe ziemne petau ge teibeu zie.”</text>
+        </form>
+      </example>
+      <example source="GEN 3:22">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang cu, “Ainei, minabe cu au keyi kesia ci eh anui nzwa hangge dida. Cine cu pecu peu pe ba ketwa pet eh kering tsingbang gade keulwe cide tyei kerabe ma, nah peu ring lamui kerabe ma.”</text>
+        </form>
+      </example>
+      <example source="GEN 4:9">
+        <form lang="nzm">
+          <text>Ge RAMPAUBE Cain de keteu, “Daiga n sinabe Abel la no?” Pa cu, “Ih ci ma. Ih a sinabe de kekwabe ni?” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="3deff6c7-c897-5939-a47d-a4be121190b7" guid="3deff6c7-c897-5939-a47d-a4be121190b7">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dida</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2704. References: GEN 1:29, GEN 1:30, GEN 3:12.</text>
+      </form>
+    </note>
+    <sense id="03108a56-fba6-5a0a-bd81-69eb030d0b64">
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+      <example source="GEN 1:30">
+        <form lang="nzm">
+          <text>Nah kideu ga renaam kaune pelane, tinggimdung ruine leune, nah kideu ga bwakela leune, nah kering cuingi kebam kau leune ziemne taktyei tei kera Ih tsehei kemdiak bang leune peu dida.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 3:12">
+        <form lang="nzm">
+          <text>Minabe cu, “Nang acu ngngwa la kera kepeu mipui de, pa ne tsingbang de gade acu matsi peu, nah Ih tyei dida,” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="3dedc2d8-2f25-5a4f-9a52-f9e7ebd84c78" guid="3dedc2d8-2f25-5a4f-9a52-f9e7ebd84c78">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kerane</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2704. References: GEN 1:15, GEN 1:17, GEN 1:18.</text>
+      </form>
+    </note>
+    <sense id="f511b158-fcf8-54c2-af45-64657f696a4f">
+      <example source="GEN 1:15">
+        <form lang="nzm">
+          <text>Peu cidungde de ting ga tingkam ga kebaadung lulo, kideu reu peu baalu kerane.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:17">
+        <form lang="nzm">
+          <text>Tinggwang peu kideu reu baalu kerane cidungde pwa ting gage kailu,</text>
+        </form>
+      </example>
+      <example source="GEN 1:18">
+        <form lang="nzm">
+          <text>peu tingba reu nah tingmui reu di kera, nah kemui gade peu kebaa de keuntsam di kerane. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="92895f12-361f-5de9-ae0d-29853bc45f4b" guid="92895f12-361f-5de9-ae0d-29853bc45f4b">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>cai</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2525. References: GEN 2:11, GEN 2:13, GEN 2:14.</text>
+      </form>
+    </note>
+    <sense id="b52a1edf-9459-5abc-af65-4770faf6f3ec">
+      <example source="GEN 2:11">
+        <form lang="nzm">
+          <text>Kereuki keraibe zi cai Pishon. Cide kechak kebam Havilah deu pelane lwa twagwa kebam de da.</text>
+        </form>
+      </example>
+      <example source="GEN 2:13">
+        <form lang="nzm">
+          <text>Kereuki kenabe zi cai Gihon. Aide Cush deu pelane lwa twagwa bamla.</text>
+        </form>
+      </example>
+      <example source="GEN 2:14">
+        <form lang="nzm">
+          <text>Kereuki kecumbe zi cai Tigris, cide Asshur tingbangle lwagai la. Kereuki mdaibe cai Euphrates.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="c3e76838-e6c2-5795-aa52-419d0561bc48" guid="c3e76838-e6c2-5795-aa52-419d0561bc48">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>cine</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2397. References: GEN 1:21, GEN 1:27, GEN 2:21.</text>
+      </form>
+    </note>
+    <sense id="adf7ef2a-42d6-5053-a8cf-d8f3e640bd5a">
+      <example source="GEN 1:21">
+        <form lang="nzm">
+          <text>Cine Tinggwang jaaidi kaune kedidung, nah dui ga puih kebam nlai kela kering kaune leune, cidungde kenzwabe riep teilu, nah nruine pe hesiu kepungbe, cidungde kenzwabe riep teilu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:27">
+        <form lang="nzm">
+          <text>Cine Tinggwang mina de pe rehi nzwa damlu, Tinggwang rehi nzwa pa pecu damlu. Pa penaide mipei nah mipui damlu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:21">
+        <form lang="nzm">
+          <text>Cine RAMPAUBE Tinggwang minabe de peu ziep zingdi, cine minabe ziepdi. RAMPAUBE Tinggwang minabe hetura ket keulu delwe pa hetura keu kedi zam de kaudi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="4f341c0c-e378-5831-8953-9eab5e087ba6" guid="4f341c0c-e378-5831-8953-9eab5e087ba6">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ncu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2286. References: GEN 3:11, GEN 3:17, GEN 3:19.</text>
+      </form>
+    </note>
+    <sense id="15342dbc-b022-5ba1-a939-ec784f06ff0a">
+      <example source="GEN 3:11">
+        <form lang="nzm">
+          <text>Tinggwang cu, “Caune nang paaula lie ncu ranglia no? Ih ncu tyei helo rang kebeu tsingbang de gade nang tyei di dini?” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 3:17">
+        <form lang="nzm">
+          <text>Pa Adam dage rang eh, “Nang n nau kwa kingnei kedine, nah Ih ncu, ‘Nang cide gade tyei so,’ de rang kebeu tsingbang de gade tyei kedine, n ziemne hangdeube reset pung zie; n teilung pelane nang keherei eh n pok peei tyei zie.</text>
+        </form>
+      </example>
+      <example source="GEN 3:19">
+        <form lang="nzm">
+          <text>Nang n zu nlop duile n pok peei tyei zie, nang hangdeu ga cailigwang dai kemaktane, kedanemene ncu cikade teilu. Tangdei le ncu teilu, nah nang tangdei mmi dai dizie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="e6abefde-56d2-55db-8e6f-fe19396d6bbf" guid="e6abefde-56d2-55db-8e6f-fe19396d6bbf">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>beu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2245. References: GEN 1:22, GEN 1:28, GEN 2:7.</text>
+      </form>
+    </note>
+    <sense id="e6b3b6dc-3386-58b3-981c-fdde2e7a94a6">
+      <example source="GEN 1:22">
+        <form lang="nzm">
+          <text>Tinggwang cidungde de samlam beu eh, “Lunghyi lu nah lungh hinglu, nah jaaidi duidung ga lungh puihlu. Peu kideu ga nruinedung kiee petlu.”</text>
+        </form>
+      </example>
+      <example source="GEN 1:28">
+        <form lang="nzm">
+          <text>Nah Tinggwang penaide samlam beu eh penai dade, “Lunghyi lu, nah lungh hinglu. Kideube lungh puihlu, nah cide gumlu. Jaaidi ga hekadung reu, ting ga nruinedung reu, nah kideu reu ga nlai kela kering kaune pelane reu kengking teulu,” de ranggai.</text>
+        </form>
+      </example>
+      <example source="GEN 2:7">
+        <form lang="nzm">
+          <text>Nah RAMPAUBE Tinggwang hangdeu ga tangdei gade mina gede teilu, nah pe ngkieki gage kering cuingi ngngi gai beu, ge minabe ring cuhlu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="df8d8c5c-dc8b-5dc0-a087-f8bea82ef64d" guid="df8d8c5c-dc8b-5dc0-a087-f8bea82ef64d">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>le</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2179. References: GEN 1:20, GEN 2:19, GEN 2:22.</text>
+      </form>
+    </note>
+    <sense id="3743c355-864f-5d7b-a0dd-417527f55bc4">
+      <example source="GEN 1:20">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu ring kela makaunedung kekiee le duidung puihlu, nah peu nruinedung de kideu reu ting ga lim lu,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 2:19">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang tangdei le luh ga makaune pelane nah ting ga nruine leune teigai. Delwe pa cidungde zi dai msiak beu ziebi pie eh cidungde minabe da ngngwa gwang beu. Minabe kering kaune ket ket kecu zi msiak kebeu keheibe, cide pe zidi.</text>
+        </form>
+      </example>
+      <example source="GEN 2:22">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe dade hetura keu kelu de le pa mipui ge de teilu delwe minabe da pecu ngngwa gwang beu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="e1e06f83-65d6-5907-b68e-127d31fa3f26" guid="e1e06f83-65d6-5907-b68e-127d31fa3f26">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>cu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2166. References: GEN 1:29, GEN 2:5, GEN 2:23.</text>
+      </form>
+    </note>
+    <sense id="fb5eabe6-6bdc-5ba3-b6a3-ddec15b3d565">
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+      <example source="GEN 2:5">
+        <form lang="nzm">
+          <text>kideu ga tsingbang gede lungh cu mereu, nah luh ga mabang gede pwakcuh mereu, kedanemene RAMPAUBE Tinggwang kideu reu ga peu tingrui gai mereu kecune, nah migede hangdeube tatyei kera bam kemakne.</text>
+        </form>
+      </example>
+      <example source="GEN 2:23">
+        <form lang="nzm">
+          <text>Ge minabe cu, “Kamtube, aide au pera a ra, nah pe teih a teih. Pecu ‘mipui’ de qu zie, kedanemene pecu au mipeibe dade keu mpet kelune.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="e75eb67b-5fa6-5db7-bd63-28795d79a506" guid="e75eb67b-5fa6-5db7-bd63-28795d79a506">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>pecai</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2160. References: GEN 1:24, GEN 1:26, GEN 2:18.</text>
+      </form>
+    </note>
+    <sense id="c6b98633-7502-583e-92ce-294324ec010d">
+      <example source="GEN 1:24">
+        <form lang="nzm">
+          <text>Pecai Tinggwang, “Peu kideube de ring kela makaune ketsamtsam hingpet lu: kauruine, bwakela kaudung, nah kideu ga renaam kaunedung, ket ket kecu cidungde kenzwabe riep gade,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 2:18">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang rang eh, “Minabe pekatei kebam yi ma. Ih pecu kenghabe pe ziemne petau ge teibeu zie.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="08bb8592-b78a-58c3-9372-6bc46abb9066" guid="08bb8592-b78a-58c3-9372-6bc46abb9066">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ne</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2118. References: GEN 1:2, GEN 3:1, GEN 3:10.</text>
+      </form>
+    </note>
+    <sense id="5f9971f0-030c-5fe9-9a3e-7e71dfd5ec74">
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 3:1">
+        <form lang="nzm">
+          <text>Henei ne RAMPAUBE Tinggwang hangdeu ga makaune tei kegaidung kakde mriaktube. Pa mipuibe dade cu, “Tinggwang, ‘Nang hegurie ga tsingbang keheibe tsi de tyei so’ de rang kesang de ni?” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 3:10">
+        <form lang="nzm">
+          <text>Ge minabe rang eh, “Ih hegurie ga n kwa siu, nah Ih au ngngi di, kedanemene Ih paaula kebam ne; cine Ih mbaidi.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="7b4de501-2c9b-51de-a820-f3029b11be0a" guid="7b4de501-2c9b-51de-a820-f3029b11be0a">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>aide</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2084. References: GEN 2:13, GEN 2:23, GEN 3:14.</text>
+      </form>
+    </note>
+    <sense id="b2e05a2c-8aa4-5f05-802b-efa654b672e8">
+      <example source="GEN 2:13">
+        <form lang="nzm">
+          <text>Kereuki kenabe zi cai Gihon. Aide Cush deu pelane lwa twagwa bamla.</text>
+        </form>
+      </example>
+      <example source="GEN 2:23">
+        <form lang="nzm">
+          <text>Ge minabe cu, “Kamtube, aide au pera a ra, nah pe teih a teih. Pecu ‘mipui’ de qu zie, kedanemene pecu au mipeibe dade keu mpet kelune.”</text>
+        </form>
+      </example>
+      <example source="GEN 3:14">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang henei dade cu, “Nang aide tei kedine, makaune pelane kakde nah luh ga teikuu pelane kakde nang rünne reset pung zie. Nang n za le lia zie, nah n teilung pelane nang tangdei tyei zie.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="7d5de430-9351-5cfa-89e9-6cd90e8bd9cc" guid="7d5de430-9351-5cfa-89e9-6cd90e8bd9cc">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>mede</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 2055. References: GEN 8:21, GEN 13:9, GEN 14:23.</text>
+      </form>
+    </note>
+    <sense id="140da0ac-0df8-526f-b598-79dcea705818">
+      <example source="GEN 8:21">
+        <form lang="nzm">
+          <text>RAMPAUBE ru kegai perim kehengui de pesui lu, nah pe lung gade cu, “Ih madaude mina ziemne hangdeube de reset dai lakta, penui lungcet penui henane gade mau ladi lie de. Mede Ih tei kedi nzwa, Ih madaude ring kela leune de ngkap dai lakta.</text>
+        </form>
+      </example>
+      <example source="GEN 13:9">
+        <form lang="nzm">
+          <text>Hangdeu pelane ndwa ga bam de meni? Anai kelamtsam lugo. Nang hile bie mie cai, Ih zetle bie mie zie; mede nang zetle bie mie cai Ih hile bie mie zie,” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 14:23">
+        <form lang="nzm">
+          <text>Ih helangria nage, mede picum ria nage, mede n gu makeheibe de keu lak lie kecu, iciu eh nang, ‘Ih ne Abram de tei mahei beu,’ de eh madaude rang melu kerane.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="ccce68f6-fbc2-5d8f-8416-0c40b3dfb3ec" guid="ccce68f6-fbc2-5d8f-8416-0c40b3dfb3ec">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dade</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1993. References: GEN 1:28, GEN 2:22, GEN 2:23.</text>
+      </form>
+    </note>
+    <sense id="19c743ec-ab2e-5e58-9214-ef4b7780029e">
+      <example source="GEN 1:28">
+        <form lang="nzm">
+          <text>Nah Tinggwang penaide samlam beu eh penai dade, “Lunghyi lu, nah lungh hinglu. Kideube lungh puihlu, nah cide gumlu. Jaaidi ga hekadung reu, ting ga nruinedung reu, nah kideu reu ga nlai kela kering kaune pelane reu kengking teulu,” de ranggai.</text>
+        </form>
+      </example>
+      <example source="GEN 2:22">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe dade hetura keu kelu de le pa mipui ge de teilu delwe minabe da pecu ngngwa gwang beu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:23">
+        <form lang="nzm">
+          <text>Ge minabe cu, “Kamtube, aide au pera a ra, nah pe teih a teih. Pecu ‘mipui’ de qu zie, kedanemene pecu au mipeibe dade keu mpet kelune.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b1504422-b2de-5ba1-b655-1747a21dd7f1" guid="b1504422-b2de-5ba1-b655-1747a21dd7f1">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>delwe</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1988. References: GEN 2:3, GEN 2:8, GEN 2:15.</text>
+      </form>
+    </note>
+    <sense id="41431885-9dbd-5789-abd7-d92e5db30232">
+      <example source="GEN 2:3">
+        <form lang="nzm">
+          <text>Tinggwang lang henane benai de samlam gai delwe cide tei mcilu, kedanemene cipau nai pa dam kegai pe bata leune gade mtak kelune.</text>
+        </form>
+      </example>
+      <example source="GEN 2:8">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang tingbangle bie Eden gage hegurie ge teilu, delwe pa teikelu minabe de pa cika ge kailu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:15">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe de ngngwa lu delwe pecu Eden gurie gage kailu, cide tatyei nah kwa kerane.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="2b73719e-bd2f-5629-84f7-b74259051601" guid="2b73719e-bd2f-5629-84f7-b74259051601">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>sam</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1945. References: GEN 2:16, GEN 15:1, GEN 15:4.</text>
+      </form>
+    </note>
+    <sense id="306e3c18-81a9-52ba-89ad-08d2de80e777">
+      <example source="GEN 2:16">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang minabe dage sam kaibeu eh, “Nang hegurie ga tsingbang keheibe gade tyei lubui;</text>
+        </form>
+      </example>
+      <example source="GEN 15:1">
+        <form lang="nzm">
+          <text>Ma aidungde cai RAMPAUBE sam Abram da marengei gade gwang eh cu, “Ngngi so, Abram, Ih au ncu kegumbe nah n ziehi au disüt zie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 15:4">
+        <form lang="nzm">
+          <text>Cidau, ainei, RAMPAUBE sam peda gwang eh cu, “Aipau pei de n mapwabe lak; dede nkatei n napei ne n mapwabe zie,” debeu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="39222997-caab-5ed4-b6c2-6b4a8940ed3f" guid="39222997-caab-5ed4-b6c2-6b4a8940ed3f">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>la</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1944. References: GEN 2:14, GEN 3:12, GEN 4:9.</text>
+      </form>
+    </note>
+    <sense id="e43e3517-7b75-5d0f-bdad-fd92444113cf">
+      <example source="GEN 2:14">
+        <form lang="nzm">
+          <text>Kereuki kecumbe zi cai Tigris, cide Asshur tingbangle lwagai la. Kereuki mdaibe cai Euphrates.</text>
+        </form>
+      </example>
+      <example source="GEN 3:12">
+        <form lang="nzm">
+          <text>Minabe cu, “Nang acu ngngwa la kera kepeu mipui de, pa ne tsingbang de gade acu matsi peu, nah Ih tyei dida,” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 4:9">
+        <form lang="nzm">
+          <text>Ge RAMPAUBE Cain de keteu, “Daiga n sinabe Abel la no?” Pa cu, “Ih ci ma. Ih a sinabe de kekwabe ni?” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="f0bd4bff-2f08-56f5-a065-ef3851a646c8" guid="f0bd4bff-2f08-56f5-a065-ef3851a646c8">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>reu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1933. References: GEN 1:2, GEN 1:15, GEN 1:16.</text>
+      </form>
+    </note>
+    <sense id="210a6a54-5fb3-5bed-8295-1b221c2fcdb4">
+      <example source="GEN 1:2">
+        <form lang="nzm">
+          <text>Kideube pe rehi gah nah mta-mrwa. Dui kecok de reu kemui ne puih bam. Nah Tinggwang Rabe duidung reu ga nlai bam.</text>
+        </form>
+      </example>
+      <example source="GEN 1:15">
+        <form lang="nzm">
+          <text>Peu cidungde de ting ga tingkam ga kebaadung lulo, kideu reu peu baalu kerane.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:16">
+        <form lang="nzm">
+          <text>Tinggwang kebaa kedi kena teilu—kebaa diki kecu de peu tingba reu di kera, nah kebaa ceuki kecu de peu tingmui reu di kera. Pa heghidung de teilu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="de5f217a-7349-5cc4-ac48-d4c2265a3d73" guid="de5f217a-7349-5cc4-ac48-d4c2265a3d73">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>teu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1821. References: GEN 1:26, GEN 3:21, GEN 4:17.</text>
+      </form>
+    </note>
+    <sense id="4a36a653-058a-5054-836e-9f50414dbe25">
+      <example source="GEN 1:26">
+        <form lang="nzm">
+          <text>Pecai Tinggwang rang eh, “Anui mina de anui nzwa, nah anui rehi nzwa tei lugo. Nah peu penuide jaaidi ga heka reu, ting ga nruinedung reu, nah kauruine reu, nah kideu pelane reu, nah kideu ga makaune bwa kela pelane reu peu kengking teu lugo,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 3:21">
+        <form lang="nzm">
+          <text>Nah RAMPAUBE Tinggwang Adam penai pe nau ziemne makaune geu teu paiheni teilwe penaide cum beu.</text>
+        </form>
+      </example>
+      <example source="GEN 4:17">
+        <form lang="nzm">
+          <text>Cain pe nau de ngngwa nauhepeizai teidi nah pa tetlak lu, nah Enoch de nnalu. Pecai pa namdi ge teilu nah cide pe napei Enoch zi teu qulu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="25f8a787-b3b4-55d4-9527-3c314dc3cd30" guid="25f8a787-b3b4-55d4-9527-3c314dc3cd30">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dau</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1794. References: GEN 1:1, GEN 3:16, GEN 4:8.</text>
+      </form>
+    </note>
+    <sense id="a7d5039d-da99-5729-ab86-4f44e848c46d">
+      <example source="GEN 1:1">
+        <form lang="nzm">
+          <text>Kendeu dau, Tinggwang tinggimdung nah kideu damgai.</text>
+        </form>
+      </example>
+      <example source="GEN 3:16">
+        <form lang="nzm">
+          <text>Pa mipui dade, “Nang hena nna kecu dau Ih n rei tei ngkiee beu zie; iciu eh nang keherei eh hena nna luzie. Nang n nahpei de hengim lazie, dede pa n reu dizie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 4:8">
+        <form lang="nzm">
+          <text>Langnai ge Cain pe sinabe Abel de mpau. Nah penai luh ga kela dau, Cain pe sinabe Abel de pe ratadi eh pecu teitsetdi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="ae4175c4-c936-5a5d-9092-5e1845e6f118" guid="ae4175c4-c936-5a5d-9092-5e1845e6f118">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>napei</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1790. References: GEN 4:17, GEN 9:24, GEN 10:25.</text>
+      </form>
+    </note>
+    <sense id="495aebfa-0d5b-574f-a30f-25f627d96c72">
+      <example source="GEN 4:17">
+        <form lang="nzm">
+          <text>Cain pe nau de ngngwa nauhepeizai teidi nah pa tetlak lu, nah Enoch de nnalu. Pecai pa namdi ge teilu nah cide pe napei Enoch zi teu qulu.</text>
+        </form>
+      </example>
+      <example source="GEN 9:24">
+        <form lang="nzm">
+          <text>Noah pe zau sakmiee gade mcing lwe pe napei henatube peda ge tei kegai de pa cilu ge,</text>
+        </form>
+      </example>
+      <example source="GEN 10:25">
+        <form lang="nzm">
+          <text>Eber pe napei hangna bamla. Hangge zi cai Peleg, kedanemene pe tingdau kideube pangpop kedine. Pe sinabe zi cai Joktan.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="02dcb8f0-bc75-520f-a27c-300286c3aaf3" guid="02dcb8f0-bc75-520f-a27c-300286c3aaf3">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ngau</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1770. References: GEN 1:4, GEN 2:9, GEN 2:20.</text>
+      </form>
+    </note>
+    <sense id="18cce915-a5d1-59ab-920a-fea8ed47daed">
+      <example source="GEN 1:4">
+        <form lang="nzm">
+          <text>Tinggwang kebaa de yi kecu ngau lu. Nah Tinggwang kemui gade kebaa de keuntsamdi.</text>
+        </form>
+      </example>
+      <example source="GEN 2:9">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang hangdeu gade tsingbang ngau hezuyi nah ketyeipok ziemne keyi leune peu lunghlu. Hegurie sum ga kering tsingbang, nah keyi kesia maci peu kela bang de bam.</text>
+        </form>
+      </example>
+      <example source="GEN 2:20">
+        <form lang="nzm">
+          <text>Minabe kauruine pelane, ting ga nruinedung pelane, nah hangdeu ga makaune pelane zi msiaklu. Dede minabe de kenghabe pe ziemne petau ge de ngau luma.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b8ba53f1-34d3-5287-b1b6-772733c371ea" guid="b8ba53f1-34d3-5287-b1b6-772733c371ea">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kedi</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1760. References: GEN 1:16, GEN 2:21, GEN 7:16.</text>
+      </form>
+    </note>
+    <sense id="26bd63cf-6738-55f4-9d50-3a2c02403647">
+      <example source="GEN 1:16">
+        <form lang="nzm">
+          <text>Tinggwang kebaa kedi kena teilu—kebaa diki kecu de peu tingba reu di kera, nah kebaa ceuki kecu de peu tingmui reu di kera. Pa heghidung de teilu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:21">
+        <form lang="nzm">
+          <text>Cine RAMPAUBE Tinggwang minabe de peu ziep zingdi, cine minabe ziepdi. RAMPAUBE Tinggwang minabe hetura ket keulu delwe pa hetura keu kedi zam de kaudi.</text>
+        </form>
+      </example>
+      <example source="GEN 7:16">
+        <form lang="nzm">
+          <text>Nah cidungde nlwet lu, kering kaune pelane pepui peseu nlwetlu, Tinggwang pecu samkai kebeu nzwa. Nah RAMPAUBE penui nlwet kedi cai kikambe ngkuidi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b35edf16-f622-54b1-a7af-f6e0117fe943" guid="b35edf16-f622-54b1-a7af-f6e0117fe943">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ranggai</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1723. References: GEN 1:3, GEN 1:9, GEN 1:24.</text>
+      </form>
+    </note>
+    <sense id="d2e865c6-371f-5340-bd08-ca50117ebf77">
+      <example source="GEN 1:3">
+        <form lang="nzm">
+          <text>Tinggwang, “Peu kebaa petlu,” de ranggai ge kebaa petlu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:9">
+        <form lang="nzm">
+          <text>Cipaucai Tinggwang, “Ting kangga duidung kebam de peu heni ge ga gwang ngkwa dilu, nah peu kecangh deu petlu,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:24">
+        <form lang="nzm">
+          <text>Pecai Tinggwang, “Peu kideube de ring kela makaune ketsamtsam hingpet lu: kauruine, bwakela kaudung, nah kideu ga renaam kaunedung, ket ket kecu cidungde kenzwabe riep gade,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="181239b0-9557-5b20-804d-13d2c3215977" guid="181239b0-9557-5b20-804d-13d2c3215977">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kela</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1710. References: GEN 1:12, GEN 1:20, GEN 1:21.</text>
+      </form>
+    </note>
+    <sense id="5cb15a84-f9a1-5f2c-abfc-a11071eeb751">
+      <example source="GEN 1:12">
+        <form lang="nzm">
+          <text>Nah kideube tsehei kemdiak lungh petlu, mabang kenzwabedung petsi leuh petlu kelabedung, nah tsingbangdung, petsi ga peleuh kebambe, petsi buihlu kela kenzwabedung. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:20">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu ring kela makaunedung kekiee le duidung puihlu, nah peu nruinedung de kideu reu ting ga lim lu,” degai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:21">
+        <form lang="nzm">
+          <text>Cine Tinggwang jaaidi kaune kedidung, nah dui ga puih kebam nlai kela kering kaune leune, cidungde kenzwabe riep teilu, nah nruine pe hesiu kepungbe, cidungde kenzwabe riep teilu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="ce12f862-dae1-528e-b613-34594e3f391d" guid="ce12f862-dae1-528e-b613-34594e3f391d">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>teilu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1704. References: GEN 1:7, GEN 1:16, GEN 1:21.</text>
+      </form>
+    </note>
+    <sense id="4e910449-46c7-5dcf-b295-f03324ad44f3">
+      <example source="GEN 1:7">
+        <form lang="nzm">
+          <text>Tinggwang tingkam teilu, nah duidung tingkam kangle kebam de gade duidung tingkam reule kebam de keuntsamdi. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:16">
+        <form lang="nzm">
+          <text>Tinggwang kebaa kedi kena teilu—kebaa diki kecu de peu tingba reu di kera, nah kebaa ceuki kecu de peu tingmui reu di kera. Pa heghidung de teilu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:21">
+        <form lang="nzm">
+          <text>Cine Tinggwang jaaidi kaune kedidung, nah dui ga puih kebam nlai kela kering kaune leune, cidungde kenzwabe riep teilu, nah nruine pe hesiu kepungbe, cidungde kenzwabe riep teilu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="31085e4b-73b5-5d1e-9d45-dd1fb1004b92" guid="31085e4b-73b5-5d1e-9d45-dd1fb1004b92">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>pei</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1655. References: GEN 2:24, GEN 4:18, GEN 4:20.</text>
+      </form>
+    </note>
+    <sense id="7c581038-c456-5465-8498-6cf9634ab851">
+      <example source="GEN 2:24">
+        <form lang="nzm">
+          <text>Ciziemne mipei ge pe pui pe pei de gidi eh pa pe nau de ngngwa ket tei dizie, nah penai ngngwa teih ge dizie.</text>
+        </form>
+      </example>
+      <example source="GEN 4:18">
+        <form lang="nzm">
+          <text>Enoch pena Irad lunghlu. Irad au Mehujael pei. Mehujael au Methushael pei. Methushael au Lamech pei.</text>
+        </form>
+      </example>
+      <example source="GEN 4:20">
+        <form lang="nzm">
+          <text>Adah Jabal de nnalu. Pa au hekaune gui kelame nah paiki ga lungh kelame pei.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="00dcf4eb-a32f-5abf-841c-31e5a590a551" guid="00dcf4eb-a32f-5abf-841c-31e5a590a551">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>pwa</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1599. References: GEN 1:5, GEN 1:17, GEN 6:14.</text>
+      </form>
+    </note>
+    <sense id="18d06d43-17e4-5db4-8fec-5d66eecc6659">
+      <example source="GEN 1:5">
+        <form lang="nzm">
+          <text>Tinggwang kebaa zi msiak pwa “tingba” qulu nah pa kemui de de “tingmui” qulu. Tinghegi cang gwangdi nah tingcang gwanglu, cide raitu benai.</text>
+        </form>
+      </example>
+      <example source="GEN 1:17">
+        <form lang="nzm">
+          <text>Tinggwang peu kideu reu baalu kerane cidungde pwa ting gage kailu,</text>
+        </form>
+      </example>
+      <example source="GEN 6:14">
+        <form lang="nzm">
+          <text>N ziemne cypress tsing keyi pwa liem ge teilu. Liem ga kibungdung teilu, nah cide hegwale de helungle de tsingcam le kaulu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="ec8cdea7-8d46-58b3-b9ce-ca3cbe68c0f1" guid="ec8cdea7-8d46-58b3-b9ce-ca3cbe68c0f1">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>di</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1579. References: GEN 1:16, GEN 1:18, GEN 2:10.</text>
+      </form>
+    </note>
+    <sense id="255a9cca-bf48-5e23-99b4-8060d8dbe163">
+      <example source="GEN 1:16">
+        <form lang="nzm">
+          <text>Tinggwang kebaa kedi kena teilu—kebaa diki kecu de peu tingba reu di kera, nah kebaa ceuki kecu de peu tingmui reu di kera. Pa heghidung de teilu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:18">
+        <form lang="nzm">
+          <text>peu tingba reu nah tingmui reu di kera, nah kemui gade peu kebaa de keuntsam di kerane. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:10">
+        <form lang="nzm">
+          <text>Eden gade kereuki ge lwapet eh hegurie dui hetau beula, nah cikade cide mzipwa kereuki mdai di.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="1c2ea87a-a4b1-515b-85d6-f49e58271506" guid="1c2ea87a-a4b1-515b-85d6-f49e58271506">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>deu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1551. References: GEN 1:9, GEN 1:10, GEN 2:11.</text>
+      </form>
+    </note>
+    <sense id="6f371c6a-bff5-57e1-9dcd-297fc1d6001d">
+      <example source="GEN 1:9">
+        <form lang="nzm">
+          <text>Cipaucai Tinggwang, “Ting kangga duidung kebam de peu heni ge ga gwang ngkwa dilu, nah peu kecangh deu petlu,” de ranggai. Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:10">
+        <form lang="nzm">
+          <text>Tinggwang kecangh deu de de “kideu” lie qulu, nah pa duidung gwang ngkwa kelu de de “jaaididung” lie qulu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:11">
+        <form lang="nzm">
+          <text>Kereuki keraibe zi cai Pishon. Cide kechak kebam Havilah deu pelane lwa twagwa kebam de da.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="5b60ced2-819b-5786-a16f-04ccd7627538" guid="5b60ced2-819b-5786-a16f-04ccd7627538">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>hegwangpei</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1541. References: GEN 14:17, GEN 34:2, GEN 39:20.</text>
+      </form>
+    </note>
+    <sense id="52c4a23c-1334-5391-be40-be07d5259f26">
+      <example source="GEN 14:17">
+        <form lang="nzm">
+          <text>Abram Kedorlaomer nah hegwangme pecu nzang kelame de ngamlu eh cailigwang kelu cai, Sodom gwangpei Shaveh Langkam (Hegwangpei Langkam de de qula) ga pecu redau kera pet.</text>
+        </form>
+      </example>
+      <example source="GEN 34:2">
+        <form lang="nzm">
+          <text>Hivime pei Hamor napei Shechem, cipau deu ga hegwangpei pecu ngaulu ge, pa pecu herak lu delwe pecu teeudi, nah pa pecu tei msiadi.</text>
+        </form>
+      </example>
+      <example source="GEN 39:20">
+        <form lang="nzm">
+          <text>Joseph mpaube pecu tuilu delwe hebaangki, hegwangpei baangme de kai kenzeu gage kaidi. Nah pa hebaangki ga bamdi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="7cadfca7-7622-5142-a35f-16402377826d" guid="7cadfca7-7622-5142-a35f-16402377826d">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>lungh</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1529. References: GEN 1:11, GEN 1:12, GEN 1:22.</text>
+      </form>
+    </note>
+    <sense id="acdf4ab6-b3b1-56b0-82e3-cc38362bec92">
+      <example source="GEN 1:11">
+        <form lang="nzm">
+          <text>Tinggwang rang eh, “Peu kideube de tsehei kemdiak lungh pet lu: mabang petsi leuh petlu keladung nah matsi bang petsi buihlu keladung, petsi ga peleuh kebambe, cidungde ket ket kecu kenzwabe riep gade.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:12">
+        <form lang="nzm">
+          <text>Nah kideube tsehei kemdiak lungh petlu, mabang kenzwabedung petsi leuh petlu kelabedung, nah tsingbangdung, petsi ga peleuh kebambe, petsi buihlu kela kenzwabedung. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:22">
+        <form lang="nzm">
+          <text>Tinggwang cidungde de samlam beu eh, “Lunghyi lu nah lungh hinglu, nah jaaidi duidung ga lungh puihlu. Peu kideu ga nruinedung kiee petlu.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="23758af7-9f74-53b9-b660-206e2929fe29" guid="23758af7-9f74-53b9-b660-206e2929fe29">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kelame</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1515. References: GEN 4:12, GEN 4:14, GEN 4:20.</text>
+      </form>
+    </note>
+    <sense id="d8afd37c-60f2-5cee-9e08-4cfb55c4144f">
+      <example source="GEN 4:12">
+        <form lang="nzm">
+          <text>Nang hangdeu tatyei kecu dau, cide n ziemne magede lunghcuh beu lakta. Nang kideu ga pak kelame ge nah rwapwa kelame ge dizie.”</text>
+        </form>
+      </example>
+      <example source="GEN 4:14">
+        <form lang="nzm">
+          <text>Ainei, nang henai hangdeube gade acu gwagi dida, nah acu n dwaga de hebaidi zie da. Ih au kideu ga pak kelame ge nah rwapwa kelame ge dizie da, nah acu ngau kelu keheibe de acu teitsetdi zie da,” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 4:20">
+        <form lang="nzm">
+          <text>Adah Jabal de nnalu. Pa au hekaune gui kelame nah paiki ga lungh kelame pei.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="abd2a196-b343-55bf-ab93-4407fbf70235" guid="abd2a196-b343-55bf-ab93-4407fbf70235">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>minadung</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1460. References: GEN 4:26, GEN 6:1, GEN 6:9.</text>
+      </form>
+    </note>
+    <sense id="1377a291-258f-5347-8b67-8465009e0bb2">
+      <example source="GEN 4:26">
+        <form lang="nzm">
+          <text>Seth pe na mipeina ge lunghlu nah pa pe zi Enosh msiaklu. Cipau tingdau minadung RAMPAUBE zi teu reca ndeudi.</text>
+        </form>
+      </example>
+      <example source="GEN 6:1">
+        <form lang="nzm">
+          <text>Minadung kideu ga lungh hing petlu nah penui napuimedung lungh luge,</text>
+        </form>
+      </example>
+      <example source="GEN 6:9">
+        <form lang="nzm">
+          <text>Aidungde Noah rasamdung. Noah au makesangme ge, nah pe ting dau pa au minadung kakde kemau tei kemakme ge. Pa Tinggwang de ngngwa hekang eh lungh gwang.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="1deb25d5-6d27-5556-a013-0981c1e29c3e" guid="1deb25d5-6d27-5556-a013-0981c1e29c3e">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>iciu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1459. References: GEN 2:1, GEN 3:16, GEN 4:15.</text>
+      </form>
+    </note>
+    <sense id="b29e9210-819c-5060-a6e8-bcdc09f19b83">
+      <example source="GEN 2:1">
+        <form lang="nzm">
+          <text>Iciu eh tinggimdung nah kideu, nah cidungde tei puih kebam leune teicang lu.</text>
+        </form>
+      </example>
+      <example source="GEN 3:16">
+        <form lang="nzm">
+          <text>Pa mipui dade, “Nang hena nna kecu dau Ih n rei tei ngkiee beu zie; iciu eh nang keherei eh hena nna luzie. Nang n nahpei de hengim lazie, dede pa n reu dizie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 4:15">
+        <form lang="nzm">
+          <text>RAMPAUBE peda ge rang eh, “Keheibe de Cain de teitset cai, cipaude de pia hena kiee ge hekum peei zie.” Pecai RAMPAUBE Cain reu gage hegiak ge giakgai, iciu eh keheibe de pecu ngaulu liede pecu teitset melu kerane.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="0f8f22b0-0633-55f1-b584-ee95e69bc3b0" guid="0f8f22b0-0633-55f1-b584-ee95e69bc3b0">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>leune</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1450. References: GEN 1:21, GEN 1:25, GEN 1:29.</text>
+      </form>
+    </note>
+    <sense id="43fa3a80-9238-5950-9f42-8e64abd217da">
+      <example source="GEN 1:21">
+        <form lang="nzm">
+          <text>Cine Tinggwang jaaidi kaune kedidung, nah dui ga puih kebam nlai kela kering kaune leune, cidungde kenzwabe riep teilu, nah nruine pe hesiu kepungbe, cidungde kenzwabe riep teilu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:25">
+        <form lang="nzm">
+          <text>Tinggwang kideu ga renaam kaunedung, kauruine, nah hangdeu reu ga bwakela kau leune cidungde kenzwabedung riep teilu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:29">
+        <form lang="nzm">
+          <text>Nah Tinggwang cu, “Ainei, Ih nnaide kideu peu reu pelane ga kebam mabang petsi leuh petlu kela leune, nah tsingbang petsi ga pe leuh bam kela leune peu dida. Cidungde nnai ziemne ketyeipok zie.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b4142580-3469-5b06-98dc-adc8e9e5b3ec" guid="b4142580-3469-5b06-98dc-adc8e9e5b3ec">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>lie</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1411. References: GEN 1:10, GEN 3:11, GEN 4:7.</text>
+      </form>
+    </note>
+    <sense id="cb90ccd4-305d-510e-99ab-6042214d75af">
+      <example source="GEN 1:10">
+        <form lang="nzm">
+          <text>Tinggwang kecangh deu de de “kideu” lie qulu, nah pa duidung gwang ngkwa kelu de de “jaaididung” lie qulu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 3:11">
+        <form lang="nzm">
+          <text>Tinggwang cu, “Caune nang paaula lie ncu ranglia no? Ih ncu tyei helo rang kebeu tsingbang de gade nang tyei di dini?” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 4:7">
+        <form lang="nzm">
+          <text>Nang petaube teilu lie cai, ncu luulu lak ni? Dede nang magade petaube tei mecai, kemau n kimui ga kwabam nah ncu kezeu lu neula, dede nang cide reu ngking lu maisia.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="a12d848f-95a3-5645-8d7d-50788c09d772" guid="a12d848f-95a3-5645-8d7d-50788c09d772">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kelu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1397. References: GEN 1:10, GEN 1:31, GEN 2:4.</text>
+      </form>
+    </note>
+    <sense id="7cf1c717-0313-5dca-ba39-b1c9f124924f">
+      <example source="GEN 1:10">
+        <form lang="nzm">
+          <text>Tinggwang kecangh deu de de “kideu” lie qulu, nah pa duidung gwang ngkwa kelu de de “jaaididung” lie qulu. Nah Tinggwang cide yi kecu ngaulu.</text>
+        </form>
+      </example>
+      <example source="GEN 1:31">
+        <form lang="nzm">
+          <text>Tinggwang pa tei kelu leune piegai, ge ainei, cide yi sütdi. Cidau tinghegi cang gwangdi nah tingcang gwanglu, cide lang pe herok benai.</text>
+        </form>
+      </example>
+      <example source="GEN 2:4">
+        <form lang="nzm">
+          <text>Aidungde tinggimdung nah kideu dam gwang kelu ha, RAMPAUBE Tinggwang tinggimdung nah kideube tei kelu benai,</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="d0c02667-f037-5146-87c8-06dfda12b122" guid="d0c02667-f037-5146-87c8-06dfda12b122">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>reca</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1392. References: GEN 4:3, GEN 4:4, GEN 4:5.</text>
+      </form>
+    </note>
+    <sense id="f00b15d0-fd01-52ec-829f-207f824bb13c">
+      <example source="GEN 4:3">
+        <form lang="nzm">
+          <text>Pecai peting ge gwangdi eh Cain pe luhlüt mei kesa pung gwang RAMPAUBE de reca tei beu.</text>
+        </form>
+      </example>
+      <example source="GEN 4:4">
+        <form lang="nzm">
+          <text>Nah Abel de pe meurün hau gade mciu kelu raitube nah pelui keyibe teugwang beu. Nah RAMPAUBE Abel nah pe reca luulu,</text>
+        </form>
+      </example>
+      <example source="GEN 4:5">
+        <form lang="nzm">
+          <text>dede pa Cain nah pe reca luulu tadi. Cine Cain pe rata sütdi, nah pezu mneudi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="5463a725-7132-5f2a-bbb3-e8b8d7eb3280" guid="5463a725-7132-5f2a-bbb3-e8b8d7eb3280">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>nnuide</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1370. References: GEN 9:2, GEN 9:3, GEN 9:10.</text>
+      </form>
+    </note>
+    <sense id="7f15b293-8286-54dd-9202-d8ad458e0b52">
+      <example source="GEN 9:2">
+        <form lang="nzm">
+          <text>Kideu ga ring kela makaune pelane, ting ga nruine pelane, hangdeu ga bwa kela pelane, nah jaaidi ga hekadung pelane nnuide hing eh lungh zie. Penuide nnui kengking kangga ge kaibeu dida.</text>
+        </form>
+      </example>
+      <example source="GEN 9:3">
+        <form lang="nzm">
+          <text>Ring eh nlai kebam pelane nnui ziemne taktyei zie. Mabang kemdiakdung Ih nnuide kepeu nzwa, cu Ih ma pelane taktyei tei kera nnuide peu la.</text>
+        </form>
+      </example>
+      <example source="GEN 9:10">
+        <form lang="nzm">
+          <text>nah nnuide ngngwa ring kela makaune pelane, nruine, kauruine, nah kideu ga makaune pelane nnuide ngngwa keladung de, liem gade mpet kelu pelane gade gwang, kideu ga ring kela kaune pelane kecang.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="f7a8ccde-c0de-58c6-8022-1d9bc7a7770b" guid="f7a8ccde-c0de-58c6-8022-1d9bc7a7770b">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dwa</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1365. References: GEN 10:9, GEN 13:10, GEN 17:1.</text>
+      </form>
+    </note>
+    <sense id="07fd53b0-6d55-5b12-a944-6004235b292b">
+      <example source="GEN 10:9">
+        <form lang="nzm">
+          <text>Pa au RAMPAUBE dwa gade teihgwa kengkingme ge. Ciziemne, “RAMPAUBE dwa gade Nimrod nzwa teihgwa kengkingme ge,” de rangla.</text>
+        </form>
+      </example>
+      <example source="GEN 13:10">
+        <form lang="nzm">
+          <text>Cine Lot pie twagwagai eh Jordan langkam pelane, Zoar ga kemie lampui pelane kecang, RAMPAUBE gurie nzwa nah Egypt deu nzwa dui yisüt kebam ngaulu. Aide au RAMPAUBE Sodom penai Gomorrah de ngkap kemak dwa.</text>
+        </form>
+      </example>
+      <example source="GEN 17:1">
+        <form lang="nzm">
+          <text>Abram mmi riakhekuiehekui dige, RAMPAUBE Abram de peu pecu ngau gai nah peda ge rang eh, “Ih au Kengking Tinggwang; a dwa ga tetlu, nah kemzuibe teilu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b2744826-bcb9-5a4b-b7e0-727545cdc2cd" guid="b2744826-bcb9-5a4b-b7e0-727545cdc2cd">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>peda</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1365. References: GEN 4:15, GEN 8:9, GEN 8:11.</text>
+      </form>
+    </note>
+    <sense id="df357e1e-eb1a-50a3-bed2-d7709633d45f">
+      <example source="GEN 4:15">
+        <form lang="nzm">
+          <text>RAMPAUBE peda ge rang eh, “Keheibe de Cain de teitset cai, cipaude de pia hena kiee ge hekum peei zie.” Pecai RAMPAUBE Cain reu gage hegiak ge giakgai, iciu eh keheibe de pecu ngaulu liede pecu teitset melu kerane.</text>
+        </form>
+      </example>
+      <example source="GEN 8:9">
+        <form lang="nzm">
+          <text>dede tamhau mtak gai kera ni ngaulu ma, nah pa peda liem ga cailigwang dailu, kedanemene dui ne kideu pelane gum pwa bam reu kecune. Pa pe ba ketwa pet tamhau de liem ga pe da keu nlwetlu.</text>
+        </form>
+      </example>
+      <example source="GEN 8:11">
+        <form lang="nzm">
+          <text>Tinghegi dige tamhau peda nligwang dai, nah ainei, pe mui ga Olive nei kering ge bam. Cine Noah kideube ga dui cam mie kedi cilu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="8e5693dc-7080-5732-af81-88d9633c779b" guid="8e5693dc-7080-5732-af81-88d9633c779b">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>israel</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1352. References: GEN 32:28, GEN 33:20, GEN 34:7.</text>
+      </form>
+    </note>
+    <sense id="08a2d3fa-fbba-53ff-a4c0-58e1587ab89c">
+      <example source="GEN 32:28">
+        <form lang="nzm">
+          <text>Minabe cu, “N zi Jacob lie qu si lak ta, dede Israel di zie da, kedanemene nang Tinggwang nah minadung de ngngwa renia da, nah nang ngkinglu da,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 33:20">
+        <form lang="nzm">
+          <text>Pa cikage recabam ge teilu nah cide de EI Elohe Israel lie qulu.</text>
+        </form>
+      </example>
+      <example source="GEN 34:7">
+        <form lang="nzm">
+          <text>Jacob napeime cipau ha de siulu ge penui luh gade gwang lu; penui deiga di, nah penui rata sütdi, kedanemene pa Jacob napui de teudi eh Israel de hengam tei kedine, kedanemene cikenzwa ta tei kerabe ma.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="2c5d265e-8f07-5ad0-8c8d-7a887a7d1609" guid="2c5d265e-8f07-5ad0-8c8d-7a887a7d1609">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>gai</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1344. References: GEN 2:3, GEN 2:5, GEN 2:7.</text>
+      </form>
+    </note>
+    <sense id="389a53b0-d832-5f5b-b2db-6dac02ef9cbe">
+      <example source="GEN 2:3">
+        <form lang="nzm">
+          <text>Tinggwang lang henane benai de samlam gai delwe cide tei mcilu, kedanemene cipau nai pa dam kegai pe bata leune gade mtak kelune.</text>
+        </form>
+      </example>
+      <example source="GEN 2:5">
+        <form lang="nzm">
+          <text>kideu ga tsingbang gede lungh cu mereu, nah luh ga mabang gede pwakcuh mereu, kedanemene RAMPAUBE Tinggwang kideu reu ga peu tingrui gai mereu kecune, nah migede hangdeube tatyei kera bam kemakne.</text>
+        </form>
+      </example>
+      <example source="GEN 2:7">
+        <form lang="nzm">
+          <text>Nah RAMPAUBE Tinggwang hangdeu ga tangdei gade mina gede teilu, nah pe ngkieki gage kering cuingi ngngi gai beu, ge minabe ring cuhlu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="843807ba-1abe-5b3f-9a5d-0626aaed3006" guid="843807ba-1abe-5b3f-9a5d-0626aaed3006">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>israelme</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1341. References: GEN 32:32, GEN 36:31, GEN 47:27.</text>
+      </form>
+    </note>
+    <sense id="05d5638f-0337-587a-992a-b016656bbd51">
+      <example source="GEN 32:32">
+        <form lang="nzm">
+          <text>Ciziemne henai kecang de Israelme makaune keling tamtok ga kebam keling nnieria de tyei lama, kedanemene minabe Jacob keling tei nwa kedi dau, cipau nnieria de tei rezam kedine.</text>
+        </form>
+      </example>
+      <example source="GEN 36:31">
+        <form lang="nzm">
+          <text>Hegwang aidungde Edom deu ga hegwang tei kegwangmedung, Israelme reu ga hegwang gede bam kemakne dwa:</text>
+        </form>
+      </example>
+      <example source="GEN 47:27">
+        <form lang="nzm">
+          <text>Iciu eh Israelme Egypt deu Goshen deu ga lunghla di. Pe minadung cika mabamdung kekiee ngaulu. Penui lungh yilu nah lungh hing sütlu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="575dc366-f8fc-5764-8261-2cd8b3df9a1d" guid="575dc366-f8fc-5764-8261-2cd8b3df9a1d">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dedi</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1337. References: GEN 3:1, GEN 3:9, GEN 3:11.</text>
+      </form>
+    </note>
+    <sense id="1b40c59a-4e03-5b4e-8e4d-e0e0bb1b4cfb">
+      <example source="GEN 3:1">
+        <form lang="nzm">
+          <text>Henei ne RAMPAUBE Tinggwang hangdeu ga makaune tei kegaidung kakde mriaktube. Pa mipuibe dade cu, “Tinggwang, ‘Nang hegurie ga tsingbang keheibe tsi de tyei so’ de rang kesang de ni?” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 3:9">
+        <form lang="nzm">
+          <text>Nah RAMPAUBE Tinggwang minabe de qu eh, “Nang daiga lano? dedi.”</text>
+        </form>
+      </example>
+      <example source="GEN 3:11">
+        <form lang="nzm">
+          <text>Tinggwang cu, “Caune nang paaula lie ncu ranglia no? Ih ncu tyei helo rang kebeu tsingbang de gade nang tyei di dini?” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="c2488b97-56bc-544a-a882-13d018cc8c7b" guid="c2488b97-56bc-544a-a882-13d018cc8c7b">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>namdi</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1295. References: GEN 4:17, GEN 10:12, GEN 11:4.</text>
+      </form>
+    </note>
+    <sense id="ebfaaaf1-7309-51f6-b7b9-15138198624a">
+      <example source="GEN 4:17">
+        <form lang="nzm">
+          <text>Cain pe nau de ngngwa nauhepeizai teidi nah pa tetlak lu, nah Enoch de nnalu. Pecai pa namdi ge teilu nah cide pe napei Enoch zi teu qulu.</text>
+        </form>
+      </example>
+      <example source="GEN 10:12">
+        <form lang="nzm">
+          <text>nah Resen teilu, cide Nineveh penai Calah kakga bam; cide au namdi disüt kecu ge.</text>
+        </form>
+      </example>
+      <example source="GEN 11:4">
+        <form lang="nzm">
+          <text>Penui cu, “Ko, Anui anui ziemne namdi ge, nah tsukwa petün ting tung cang kecu ge tei cu go, nah anuikatei anui zi tei lugo. Ciciu lu mecai, anuide kideu reu pelane ga tei zangradi zie da,” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="dad05183-5462-5f31-883c-6366149557f7" guid="dad05183-5462-5f31-883c-6366149557f7">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>dai</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1268. References: GEN 2:19, GEN 3:19, GEN 4:25.</text>
+      </form>
+    </note>
+    <sense id="8aba2f0e-005d-5fc4-bdb9-4cd72e64d4ce">
+      <example source="GEN 2:19">
+        <form lang="nzm">
+          <text>RAMPAUBE Tinggwang tangdei le luh ga makaune pelane nah ting ga nruine leune teigai. Delwe pa cidungde zi dai msiak beu ziebi pie eh cidungde minabe da ngngwa gwang beu. Minabe kering kaune ket ket kecu zi msiak kebeu keheibe, cide pe zidi.</text>
+        </form>
+      </example>
+      <example source="GEN 3:19">
+        <form lang="nzm">
+          <text>Nang n zu nlop duile n pok peei tyei zie, nang hangdeu ga cailigwang dai kemaktane, kedanemene ncu cikade teilu. Tangdei le ncu teilu, nah nang tangdei mmi dai dizie.”</text>
+        </form>
+      </example>
+      <example source="GEN 4:25">
+        <form lang="nzm">
+          <text>Adam pe nau de ngngwa nauhepeizai tei dai, nah pa mipeina keda ge nna lu. Pa pe zi Seth msiaklu eh, “Tinggwang acu Abel keleu gade mipeina keda ge peu da, kedanemene Cain ne pecu teitset kedine,” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="aa7d2cc9-2d0f-51b3-a1a8-428d0c767f20" guid="aa7d2cc9-2d0f-51b3-a1a8-428d0c767f20">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>ba</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1267. References: GEN 3:22, GEN 4:11, GEN 8:9.</text>
+      </form>
+    </note>
+    <sense id="a9b02839-ee56-51f5-aa38-ff58050b30fc">
+      <example source="GEN 3:22">
+        <form lang="nzm">
+          <text>Pecai RAMPAUBE Tinggwang cu, “Ainei, minabe cu au keyi kesia ci eh anui nzwa hangge dida. Cine cu pecu peu pe ba ketwa pet eh kering tsingbang gade keulwe cide tyei kerabe ma, nah peu ring lamui kerabe ma.”</text>
+        </form>
+      </example>
+      <example source="GEN 4:11">
+        <form lang="nzm">
+          <text>Nah cu ncu hangdeube gade reset dida, n ba gade n sinabe jai luu kera pe mui ngkei kelude gade.</text>
+        </form>
+      </example>
+      <example source="GEN 8:9">
+        <form lang="nzm">
+          <text>dede tamhau mtak gai kera ni ngaulu ma, nah pa peda liem ga cailigwang dailu, kedanemene dui ne kideu pelane gum pwa bam reu kecune. Pa pe ba ketwa pet tamhau de liem ga pe da keu nlwetlu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="b9022fa9-c221-5833-ac21-a248baf17a1e" guid="b9022fa9-c221-5833-ac21-a248baf17a1e">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>aidungde</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1251. References: GEN 2:4, GEN 6:4, GEN 6:9.</text>
+      </form>
+    </note>
+    <sense id="17b640f9-8888-5ef8-b53f-2b03b2fb220f">
+      <example source="GEN 2:4">
+        <form lang="nzm">
+          <text>Aidungde tinggimdung nah kideu dam gwang kelu ha, RAMPAUBE Tinggwang tinggimdung nah kideube tei kelu benai,</text>
+        </form>
+      </example>
+      <example source="GEN 6:4">
+        <form lang="nzm">
+          <text>Cidau ting nah pecai de Nephilim kideu ga lungh gwang, Tinggwang napeime mina napuime de ngngwa lungh kelu gade penui name lunghlu. Nah aidungde ndaa mina kengkingme nah kenlangme.</text>
+        </form>
+      </example>
+      <example source="GEN 6:9">
+        <form lang="nzm">
+          <text>Aidungde Noah rasamdung. Noah au makesangme ge, nah pe ting dau pa au minadung kakde kemau tei kemakme ge. Pa Tinggwang de ngngwa hekang eh lungh gwang.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="ab872007-921e-5ce6-be6f-a316eda12e2b" guid="ab872007-921e-5ce6-be6f-a316eda12e2b">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>kegai</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1236. References: GEN 2:2, GEN 2:3, GEN 5:29.</text>
+      </form>
+    </note>
+    <sense id="2c9230f0-7d81-514a-9860-6cd2e84a852d">
+      <example source="GEN 2:2">
+        <form lang="nzm">
+          <text>Lang henane benai Tinggwang pa tei kegai pe ta de teicang lu nah pa lang henane benai pe ta leune gade mtaklu.</text>
+        </form>
+      </example>
+      <example source="GEN 2:3">
+        <form lang="nzm">
+          <text>Tinggwang lang henane benai de samlam gai delwe cide tei mcilu, kedanemene cipau nai pa dam kegai pe bata leune gade mtak kelune.</text>
+        </form>
+      </example>
+      <example source="GEN 5:29">
+        <form lang="nzm">
+          <text>Pa pezi Noah msiaklu eh cu, “RAMPAUBE reset kegai deu gade, hena aide anui ta nah anui bata kehung gade anuide kerelui teugwang beu zie da.”</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="5d087a08-62ae-57d7-8c73-d3736e6eb443" guid="5d087a08-62ae-57d7-8c73-d3736e6eb443">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>jisu</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1235. References: MAT 1:1, MAT 1:16, MAT 1:18.</text>
+      </form>
+    </note>
+    <sense id="2399cd17-ba88-50dd-8487-9cfb082e0c67">
+      <example source="MAT 1:1">
+        <form lang="nzm">
+          <text>Abraham napei David, David napei, Jisu Khrista paupak ha laisiukwak:</text>
+        </form>
+      </example>
+      <example source="MAT 1:16">
+        <form lang="nzm">
+          <text>Jacob au Mary nahpei Joseph pei, nah Mary ne Khrista lie qu kela Jisu de nnalu.</text>
+        </form>
+      </example>
+      <example source="MAT 1:18">
+        <form lang="nzm">
+          <text>Jisu Khrista de ainzwa eh nnalu. Pe pui, Mary, Joseph de ngngwa lungh kerane naurang teilu, dede penai ngngwa ncüt kemakne, mipuibe Kemci Rabe gade tetlak la kedi cilu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="12c30c47-c4cc-59ab-9b25-0a5a2130ee5c" guid="12c30c47-c4cc-59ab-9b25-0a5a2130ee5c">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>luzie</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1234. References: GEN 3:16, GEN 17:6, GEN 17:20.</text>
+      </form>
+    </note>
+    <sense id="d1cc341e-89b8-52ba-8416-9b401758b7bb">
+      <example source="GEN 3:16">
+        <form lang="nzm">
+          <text>Pa mipui dade, “Nang hena nna kecu dau Ih n rei tei ngkiee beu zie; iciu eh nang keherei eh hena nna luzie. Nang n nahpei de hengim lazie, dede pa n reu dizie,” debeu.</text>
+        </form>
+      </example>
+      <example source="GEN 17:6">
+        <form lang="nzm">
+          <text>Ih ncu peu lungh hing süt luzie, nah nda de heleuhdung lungh petlu zie, nah nda de hegwangme lungh gwang zie.</text>
+        </form>
+      </example>
+      <example source="GEN 17:20">
+        <form lang="nzm">
+          <text>Nah Ishmael ziemne nang kekie de Ih siulu da. Ainei, Ih pecu samlam beu zie, nah pecu peu lunghyi luzie nah peu pe leuhme lungh hing süt luzie. Pa au hegwangna kereiekena pei zie, nah Ih pecu heleuh kedi ge teibeu zie.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="bcb9c07a-6ed9-5a84-a513-6bd90d8c310a" guid="bcb9c07a-6ed9-5a84-a513-6bd90d8c310a">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>lulo</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1231. References: GEN 1:15, GEN 4:23, GEN 9:26.</text>
+      </form>
+    </note>
+    <sense id="cc6c10c6-e5bf-500d-9fba-2eec855744b0">
+      <example source="GEN 1:15">
+        <form lang="nzm">
+          <text>Peu cidungde de ting ga tingkam ga kebaadung lulo, kideu reu peu baalu kerane.” Nah cide cinzwa lu.</text>
+        </form>
+      </example>
+      <example source="GEN 4:23">
+        <form lang="nzm">
+          <text>Lamech penau kena dage rang eh, “Adah nah Zillah, a kwa kingnei lulo, nnai Lamech nau kena, Ih kerang de kingnei lulo. Ih mipei gede teitset dida, acu rezam kedine, rehangme ge de acu rezam kedine.</text>
+        </form>
+      </example>
+      <example source="GEN 9:26">
+        <form lang="nzm">
+          <text>Pa rang si eh, “Peu RAMPAUBE, Shem Tinggwang, de hetwa pung kelube tei lulo, nah Canaan de peu pe kila tei lu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="c88c50c4-88de-5f52-a261-7ee33fa3aeda" guid="c88c50c4-88de-5f52-a261-7ee33fa3aeda">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>mie</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1230. References: GEN 8:7, GEN 8:8, GEN 8:11.</text>
+      </form>
+    </note>
+    <sense id="6e8a7894-0613-5f3e-b2fa-b4e0d072b587">
+      <example source="GEN 8:7">
+        <form lang="nzm">
+          <text>Pa hegak ge de lang mpet gai, ge cide kideu ga dui ciep mie kemaktane lim nlwet mpet bamdi.</text>
+        </form>
+      </example>
+      <example source="GEN 8:8">
+        <form lang="nzm">
+          <text>Pecai pa kideu reu ga dui cam mie mi mebi pie kerane tamhau gede lang mpet gai dai,</text>
+        </form>
+      </example>
+      <example source="GEN 8:11">
+        <form lang="nzm">
+          <text>Tinghegi dige tamhau peda nligwang dai, nah ainei, pe mui ga Olive nei kering ge bam. Cine Noah kideube ga dui cam mie kedi cilu.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="7baec414-cb4a-5737-b49b-d08dbe22ad50" guid="7baec414-cb4a-5737-b49b-d08dbe22ad50">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>no</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1214. References: GEN 3:11, GEN 4:6, GEN 4:9.</text>
+      </form>
+    </note>
+    <sense id="55cc3910-cfc3-5748-97a0-00211b15b19c">
+      <example source="GEN 3:11">
+        <form lang="nzm">
+          <text>Tinggwang cu, “Caune nang paaula lie ncu ranglia no? Ih ncu tyei helo rang kebeu tsingbang de gade nang tyei di dini?” dedi.</text>
+        </form>
+      </example>
+      <example source="GEN 4:6">
+        <form lang="nzm">
+          <text>RAMPAUBE Cain dage rang eh, “Daitei nang n rata zeu no nah daitei nang n zu mneu bam no?</text>
+        </form>
+      </example>
+      <example source="GEN 4:9">
+        <form lang="nzm">
+          <text>Ge RAMPAUBE Cain de keteu, “Daiga n sinabe Abel la no?” Pa cu, “Ih ci ma. Ih a sinabe de kekwabe ni?” dedi.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+  <entry id="7fdae48e-413c-5581-bfa5-6861b8ca08f7" guid="7fdae48e-413c-5581-bfa5-6861b8ca08f7">
+    <lexical-unit>
+      <form lang="nzm">
+        <text>penai</text>
+      </form>
+    </lexical-unit>
+    <note type="general">
+      <form lang="en">
+        <text>DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. Count: 1204. References: GEN 1:28, GEN 2:24, GEN 2:25.</text>
+      </form>
+    </note>
+    <sense id="cd7f10c8-d5c9-5c4f-b409-2a8759c9b1ab">
+      <example source="GEN 1:28">
+        <form lang="nzm">
+          <text>Nah Tinggwang penaide samlam beu eh penai dade, “Lunghyi lu, nah lungh hinglu. Kideube lungh puihlu, nah cide gumlu. Jaaidi ga hekadung reu, ting ga nruinedung reu, nah kideu reu ga nlai kela kering kaune pelane reu kengking teulu,” de ranggai.</text>
+        </form>
+      </example>
+      <example source="GEN 2:24">
+        <form lang="nzm">
+          <text>Ciziemne mipei ge pe pui pe pei de gidi eh pa pe nau de ngngwa ket tei dizie, nah penai ngngwa teih ge dizie.</text>
+        </form>
+      </example>
+      <example source="GEN 2:25">
+        <form lang="nzm">
+          <text>Penai hangna na, minabe nah pe nau paaula bam, dede ngngam dima.</text>
+        </form>
+      </example>
+    </sense>
+  </entry>
+</lift>

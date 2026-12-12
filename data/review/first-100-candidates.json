@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "db2136d3-5b24-5649-b091-c422b0310ceb",
+    "headword": "de",
+    "frequency": 28528,
+    "references": [
+      "GEN 1:2",
+      "GEN 1:3",
+      "GEN 1:4"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "2ad98937-1786-5585-8997-f575de9a19e9",
+    "headword": "nah",
+    "frequency": 25852,
+    "references": [
+      "GEN 1:1",
+      "GEN 1:2",
+      "GEN 1:4"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b1995aeb-9fdb-5f72-b5ea-21b312ff26da",
+    "headword": "ge",
+    "frequency": 11380,
+    "references": [
+      "GEN 1:3",
+      "GEN 1:6",
+      "GEN 1:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "e142d244-8c09-5d28-9a71-d55b48bff248",
+    "headword": "pe",
+    "frequency": 11320,
+    "references": [
+      "GEN 1:2",
+      "GEN 1:8",
+      "GEN 1:13"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "f2ba9ef2-17c7-5dea-b41a-026ae6a12ac3",
+    "headword": "penui",
+    "frequency": 11129,
+    "references": [
+      "GEN 6:1",
+      "GEN 6:2",
+      "GEN 6:3"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "35691a71-724d-52f2-809c-c445cc90d871",
+    "headword": "eh",
+    "frequency": 10857,
+    "references": [
+      "GEN 1:6",
+      "GEN 1:11",
+      "GEN 1:14"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "28cc819a-7fca-5419-83d3-66de7e1a5a8f",
+    "headword": "ga",
+    "frequency": 10592,
+    "references": [
+      "GEN 1:2",
+      "GEN 1:9",
+      "GEN 1:11"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "4a75d77e-c867-5202-9392-bfda282e9ff2",
+    "headword": "pa",
+    "frequency": 9850,
+    "references": [
+      "GEN 1:5",
+      "GEN 1:10",
+      "GEN 1:16"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "17639c7c-c9c7-5b64-b741-467cb44787b8",
+    "headword": "ih",
+    "frequency": 9013,
+    "references": [
+      "GEN 1:29",
+      "GEN 1:30",
+      "GEN 2:18"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "966ff513-7cda-587a-adce-197d42fc4fb1",
+    "headword": "gade",
+    "frequency": 8686,
+    "references": [
+      "GEN 1:4",
+      "GEN 1:6",
+      "GEN 1:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "9b8768f3-464b-5e27-a13c-92dcb0d37db1",
+    "headword": "tei",
+    "frequency": 8628,
+    "references": [
+      "GEN 1:26",
+      "GEN 1:30",
+      "GEN 1:31"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "5b171538-dd06-5071-85b3-e51b42ce596a",
+    "headword": "zie",
+    "frequency": 7423,
+    "references": [
+      "GEN 1:29",
+      "GEN 2:17",
+      "GEN 2:18"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b3e261ca-1c4f-5228-bdd5-53c70022ab07",
+    "headword": "rampaube",
+    "frequency": 7284,
+    "references": [
+      "GEN 2:4",
+      "GEN 2:5",
+      "GEN 2:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "881ba07c-dbad-55b0-bc26-bd5794283c22",
+    "headword": "nnui",
+    "frequency": 6557,
+    "references": [
+      "GEN 9:2",
+      "GEN 9:3",
+      "GEN 9:4"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "23aee4ba-044d-5447-98fd-abe6f2f871e3",
+    "headword": "n",
+    "frequency": 5595,
+    "references": [
+      "GEN 3:10",
+      "GEN 3:14",
+      "GEN 3:15"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "f51eb36e-7ac3-5e5d-9edb-c19a39611d99",
+    "headword": "a",
+    "frequency": 5464,
+    "references": [
+      "GEN 2:23",
+      "GEN 4:9",
+      "GEN 4:13"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b6123353-497d-5844-a24b-ccf477e1b3f7",
+    "headword": "peu",
+    "frequency": 5417,
+    "references": [
+      "GEN 1:3",
+      "GEN 1:6",
+      "GEN 1:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "1c66bd0c-0b53-528a-8091-f9c10bcd3dcd",
+    "headword": "nang",
+    "frequency": 5219,
+    "references": [
+      "GEN 2:16",
+      "GEN 2:17",
+      "GEN 3:1"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "195afdcb-c8bb-5266-9fd0-ba6d6f6bd46f",
+    "headword": "au",
+    "frequency": 4799,
+    "references": [
+      "GEN 2:12",
+      "GEN 2:23",
+      "GEN 3:10"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "9559ae67-e157-5f5e-8c62-1877bf9ef3ca",
+    "headword": "dede",
+    "frequency": 4786,
+    "references": [
+      "GEN 2:6",
+      "GEN 2:17",
+      "GEN 2:20"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "9fb9ab50-f269-58c6-b9b2-5ee322da4363",
+    "headword": "bam",
+    "frequency": 4753,
+    "references": [
+      "GEN 1:2",
+      "GEN 1:6",
+      "GEN 1:29"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "17fd56d1-e335-5f77-8715-7f75cf215989",
+    "headword": "tinggwang",
+    "frequency": 4684,
+    "references": [
+      "GEN 1:1",
+      "GEN 1:2",
+      "GEN 1:3"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "3d5fe69e-7fac-50e6-b8ff-8d6706395414",
+    "headword": "pelane",
+    "frequency": 4374,
+    "references": [
+      "GEN 1:26",
+      "GEN 1:28",
+      "GEN 1:29"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "98c92fcc-3eaa-5089-883e-3f616a0a0d38",
+    "headword": "pecu",
+    "frequency": 4320,
+    "references": [
+      "GEN 1:27",
+      "GEN 2:15",
+      "GEN 2:18"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "7be85733-1aa1-5af1-be8f-e86bce8ead32",
+    "headword": "ziemne",
+    "frequency": 4198,
+    "references": [
+      "GEN 1:14",
+      "GEN 1:29",
+      "GEN 1:30"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "bff5b065-9844-52a1-bf57-fe2519c4b2d3",
+    "headword": "kera",
+    "frequency": 3915,
+    "references": [
+      "GEN 1:16",
+      "GEN 1:18",
+      "GEN 1:30"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "334e60fa-2140-55d1-828a-8b91de3c1a5a",
+    "headword": "cide",
+    "frequency": 3902,
+    "references": [
+      "GEN 1:5",
+      "GEN 1:6",
+      "GEN 1:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "fef26024-d23e-5a29-9cdb-467761482a3c",
+    "headword": "dage",
+    "frequency": 3855,
+    "references": [
+      "GEN 2:16",
+      "GEN 3:2",
+      "GEN 3:13"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "0dcba747-35f4-5142-a79d-27c2cbc27ab5",
+    "headword": "gwang",
+    "frequency": 3852,
+    "references": [
+      "GEN 1:9",
+      "GEN 1:10",
+      "GEN 2:4"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "712e4335-557a-5b1d-a289-e68cb24fb041",
+    "headword": "kedanemene",
+    "frequency": 3722,
+    "references": [
+      "GEN 2:3",
+      "GEN 2:5",
+      "GEN 2:17"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "2896a5f8-5d12-548b-b9ab-bbd02df58d25",
+    "headword": "gage",
+    "frequency": 3607,
+    "references": [
+      "GEN 1:17",
+      "GEN 2:7",
+      "GEN 2:8"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "dcd8827c-3be2-5dec-b1cd-73dc546ef61d",
+    "headword": "anui",
+    "frequency": 3505,
+    "references": [
+      "GEN 1:26",
+      "GEN 3:22",
+      "GEN 5:29"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "6769e758-04f9-5a9a-b214-fd7238a1bc7f",
+    "headword": "nzwa",
+    "frequency": 3418,
+    "references": [
+      "GEN 1:26",
+      "GEN 1:27",
+      "GEN 3:5"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "4f414695-5705-5406-b45c-9363c9758b0a",
+    "headword": "da",
+    "frequency": 3328,
+    "references": [
+      "GEN 2:11",
+      "GEN 2:19",
+      "GEN 2:22"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "77563e5b-a872-5b81-8192-afb0ed49b5b8",
+    "headword": "kebam",
+    "frequency": 3237,
+    "references": [
+      "GEN 1:7",
+      "GEN 1:9",
+      "GEN 1:21"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "5bba85dc-ffd5-5e22-8eac-a4a417427dc6",
+    "headword": "rang",
+    "frequency": 3232,
+    "references": [
+      "GEN 1:6",
+      "GEN 1:11",
+      "GEN 1:14"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "7f0139f4-f0f2-505d-8be9-fb637c708dff",
+    "headword": "lu",
+    "frequency": 3228,
+    "references": [
+      "GEN 1:4",
+      "GEN 1:6",
+      "GEN 1:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "75e10c78-5f86-5f6e-899e-c05056f898d9",
+    "headword": "ngngwa",
+    "frequency": 3210,
+    "references": [
+      "GEN 2:15",
+      "GEN 2:19",
+      "GEN 2:22"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "a33b7021-d8a5-5b44-9cad-6cf528ed2d44",
+    "headword": "mina",
+    "frequency": 3040,
+    "references": [
+      "GEN 1:26",
+      "GEN 1:27",
+      "GEN 2:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "8a739a7d-5052-529c-89a9-57999c886b81",
+    "headword": "dizie",
+    "frequency": 2979,
+    "references": [
+      "GEN 2:24",
+      "GEN 3:16",
+      "GEN 3:19"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "65936672-1bb7-53aa-a77f-af066a09797d",
+    "headword": "penuide",
+    "frequency": 2823,
+    "references": [
+      "GEN 1:26",
+      "GEN 6:7",
+      "GEN 6:13"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b1ebf2b8-b0c6-5fc4-85d3-84a95204611e",
+    "headword": "kecu",
+    "frequency": 2803,
+    "references": [
+      "GEN 1:4",
+      "GEN 1:10",
+      "GEN 1:11"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "efb6fcb2-6ee9-5e78-9f39-308ef3ab0e2c",
+    "headword": "acu",
+    "frequency": 2752,
+    "references": [
+      "GEN 3:12",
+      "GEN 3:13",
+      "GEN 4:14"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "e9ca50e0-e926-51cb-ada5-4624a44a0fb9",
+    "headword": "ma",
+    "frequency": 2739,
+    "references": [
+      "GEN 2:18",
+      "GEN 3:22",
+      "GEN 4:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "3deff6c7-c897-5939-a47d-a4be121190b7",
+    "headword": "dida",
+    "frequency": 2704,
+    "references": [
+      "GEN 1:29",
+      "GEN 1:30",
+      "GEN 3:12"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "3dedc2d8-2f25-5a4f-9a52-f9e7ebd84c78",
+    "headword": "kerane",
+    "frequency": 2704,
+    "references": [
+      "GEN 1:15",
+      "GEN 1:17",
+      "GEN 1:18"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "92895f12-361f-5de9-ae0d-29853bc45f4b",
+    "headword": "cai",
+    "frequency": 2525,
+    "references": [
+      "GEN 2:11",
+      "GEN 2:13",
+      "GEN 2:14"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "c3e76838-e6c2-5795-aa52-419d0561bc48",
+    "headword": "cine",
+    "frequency": 2397,
+    "references": [
+      "GEN 1:21",
+      "GEN 1:27",
+      "GEN 2:21"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "4f341c0c-e378-5831-8953-9eab5e087ba6",
+    "headword": "ncu",
+    "frequency": 2286,
+    "references": [
+      "GEN 3:11",
+      "GEN 3:17",
+      "GEN 3:19"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "e6abefde-56d2-55db-8e6f-fe19396d6bbf",
+    "headword": "beu",
+    "frequency": 2245,
+    "references": [
+      "GEN 1:22",
+      "GEN 1:28",
+      "GEN 2:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "df8d8c5c-dc8b-5dc0-a087-f8bea82ef64d",
+    "headword": "le",
+    "frequency": 2179,
+    "references": [
+      "GEN 1:20",
+      "GEN 2:19",
+      "GEN 2:22"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "e1e06f83-65d6-5907-b68e-127d31fa3f26",
+    "headword": "cu",
+    "frequency": 2166,
+    "references": [
+      "GEN 1:29",
+      "GEN 2:5",
+      "GEN 2:23"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "e75eb67b-5fa6-5db7-bd63-28795d79a506",
+    "headword": "pecai",
+    "frequency": 2160,
+    "references": [
+      "GEN 1:24",
+      "GEN 1:26",
+      "GEN 2:18"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "08bb8592-b78a-58c3-9372-6bc46abb9066",
+    "headword": "ne",
+    "frequency": 2118,
+    "references": [
+      "GEN 1:2",
+      "GEN 3:1",
+      "GEN 3:10"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "7b4de501-2c9b-51de-a820-f3029b11be0a",
+    "headword": "aide",
+    "frequency": 2084,
+    "references": [
+      "GEN 2:13",
+      "GEN 2:23",
+      "GEN 3:14"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "7d5de430-9351-5cfa-89e9-6cd90e8bd9cc",
+    "headword": "mede",
+    "frequency": 2055,
+    "references": [
+      "GEN 8:21",
+      "GEN 13:9",
+      "GEN 14:23"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "ccce68f6-fbc2-5d8f-8416-0c40b3dfb3ec",
+    "headword": "dade",
+    "frequency": 1993,
+    "references": [
+      "GEN 1:28",
+      "GEN 2:22",
+      "GEN 2:23"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b1504422-b2de-5ba1-b655-1747a21dd7f1",
+    "headword": "delwe",
+    "frequency": 1988,
+    "references": [
+      "GEN 2:3",
+      "GEN 2:8",
+      "GEN 2:15"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "2b73719e-bd2f-5629-84f7-b74259051601",
+    "headword": "sam",
+    "frequency": 1945,
+    "references": [
+      "GEN 2:16",
+      "GEN 15:1",
+      "GEN 15:4"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "39222997-caab-5ed4-b6c2-6b4a8940ed3f",
+    "headword": "la",
+    "frequency": 1944,
+    "references": [
+      "GEN 2:14",
+      "GEN 3:12",
+      "GEN 4:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "f0bd4bff-2f08-56f5-a065-ef3851a646c8",
+    "headword": "reu",
+    "frequency": 1933,
+    "references": [
+      "GEN 1:2",
+      "GEN 1:15",
+      "GEN 1:16"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "de5f217a-7349-5cc4-ac48-d4c2265a3d73",
+    "headword": "teu",
+    "frequency": 1821,
+    "references": [
+      "GEN 1:26",
+      "GEN 3:21",
+      "GEN 4:17"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "25f8a787-b3b4-55d4-9527-3c314dc3cd30",
+    "headword": "dau",
+    "frequency": 1794,
+    "references": [
+      "GEN 1:1",
+      "GEN 3:16",
+      "GEN 4:8"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "ae4175c4-c936-5a5d-9092-5e1845e6f118",
+    "headword": "napei",
+    "frequency": 1790,
+    "references": [
+      "GEN 4:17",
+      "GEN 9:24",
+      "GEN 10:25"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "02dcb8f0-bc75-520f-a27c-300286c3aaf3",
+    "headword": "ngau",
+    "frequency": 1770,
+    "references": [
+      "GEN 1:4",
+      "GEN 2:9",
+      "GEN 2:20"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b8ba53f1-34d3-5287-b1b6-772733c371ea",
+    "headword": "kedi",
+    "frequency": 1760,
+    "references": [
+      "GEN 1:16",
+      "GEN 2:21",
+      "GEN 7:16"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b35edf16-f622-54b1-a7af-f6e0117fe943",
+    "headword": "ranggai",
+    "frequency": 1723,
+    "references": [
+      "GEN 1:3",
+      "GEN 1:9",
+      "GEN 1:24"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "181239b0-9557-5b20-804d-13d2c3215977",
+    "headword": "kela",
+    "frequency": 1710,
+    "references": [
+      "GEN 1:12",
+      "GEN 1:20",
+      "GEN 1:21"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "ce12f862-dae1-528e-b613-34594e3f391d",
+    "headword": "teilu",
+    "frequency": 1704,
+    "references": [
+      "GEN 1:7",
+      "GEN 1:16",
+      "GEN 1:21"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "31085e4b-73b5-5d1e-9d45-dd1fb1004b92",
+    "headword": "pei",
+    "frequency": 1655,
+    "references": [
+      "GEN 2:24",
+      "GEN 4:18",
+      "GEN 4:20"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "00dcf4eb-a32f-5abf-841c-31e5a590a551",
+    "headword": "pwa",
+    "frequency": 1599,
+    "references": [
+      "GEN 1:5",
+      "GEN 1:17",
+      "GEN 6:14"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "ec8cdea7-8d46-58b3-b9ce-ca3cbe68c0f1",
+    "headword": "di",
+    "frequency": 1579,
+    "references": [
+      "GEN 1:16",
+      "GEN 1:18",
+      "GEN 2:10"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "1c2ea87a-a4b1-515b-85d6-f49e58271506",
+    "headword": "deu",
+    "frequency": 1551,
+    "references": [
+      "GEN 1:9",
+      "GEN 1:10",
+      "GEN 2:11"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "5b60ced2-819b-5786-a16f-04ccd7627538",
+    "headword": "hegwangpei",
+    "frequency": 1541,
+    "references": [
+      "GEN 14:17",
+      "GEN 34:2",
+      "GEN 39:20"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "7cadfca7-7622-5142-a35f-16402377826d",
+    "headword": "lungh",
+    "frequency": 1529,
+    "references": [
+      "GEN 1:11",
+      "GEN 1:12",
+      "GEN 1:22"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "23758af7-9f74-53b9-b660-206e2929fe29",
+    "headword": "kelame",
+    "frequency": 1515,
+    "references": [
+      "GEN 4:12",
+      "GEN 4:14",
+      "GEN 4:20"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "abd2a196-b343-55bf-ab93-4407fbf70235",
+    "headword": "minadung",
+    "frequency": 1460,
+    "references": [
+      "GEN 4:26",
+      "GEN 6:1",
+      "GEN 6:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "1deb25d5-6d27-5556-a013-0981c1e29c3e",
+    "headword": "iciu",
+    "frequency": 1459,
+    "references": [
+      "GEN 2:1",
+      "GEN 3:16",
+      "GEN 4:15"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "0f8f22b0-0633-55f1-b584-ee95e69bc3b0",
+    "headword": "leune",
+    "frequency": 1450,
+    "references": [
+      "GEN 1:21",
+      "GEN 1:25",
+      "GEN 1:29"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b4142580-3469-5b06-98dc-adc8e9e5b3ec",
+    "headword": "lie",
+    "frequency": 1411,
+    "references": [
+      "GEN 1:10",
+      "GEN 3:11",
+      "GEN 4:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "a12d848f-95a3-5645-8d7d-50788c09d772",
+    "headword": "kelu",
+    "frequency": 1397,
+    "references": [
+      "GEN 1:10",
+      "GEN 1:31",
+      "GEN 2:4"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "d0c02667-f037-5146-87c8-06dfda12b122",
+    "headword": "reca",
+    "frequency": 1392,
+    "references": [
+      "GEN 4:3",
+      "GEN 4:4",
+      "GEN 4:5"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "5463a725-7132-5f2a-bbb3-e8b8d7eb3280",
+    "headword": "nnuide",
+    "frequency": 1370,
+    "references": [
+      "GEN 9:2",
+      "GEN 9:3",
+      "GEN 9:10"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "f7a8ccde-c0de-58c6-8022-1d9bc7a7770b",
+    "headword": "dwa",
+    "frequency": 1365,
+    "references": [
+      "GEN 10:9",
+      "GEN 13:10",
+      "GEN 17:1"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b2744826-bcb9-5a4b-b7e0-727545cdc2cd",
+    "headword": "peda",
+    "frequency": 1365,
+    "references": [
+      "GEN 4:15",
+      "GEN 8:9",
+      "GEN 8:11"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "8e5693dc-7080-5732-af81-88d9633c779b",
+    "headword": "israel",
+    "frequency": 1352,
+    "references": [
+      "GEN 32:28",
+      "GEN 33:20",
+      "GEN 34:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "2c5d265e-8f07-5ad0-8c8d-7a887a7d1609",
+    "headword": "gai",
+    "frequency": 1344,
+    "references": [
+      "GEN 2:3",
+      "GEN 2:5",
+      "GEN 2:7"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "843807ba-1abe-5b3f-9a5d-0626aaed3006",
+    "headword": "israelme",
+    "frequency": 1341,
+    "references": [
+      "GEN 32:32",
+      "GEN 36:31",
+      "GEN 47:27"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "575dc366-f8fc-5764-8261-2cd8b3df9a1d",
+    "headword": "dedi",
+    "frequency": 1337,
+    "references": [
+      "GEN 3:1",
+      "GEN 3:9",
+      "GEN 3:11"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "c2488b97-56bc-544a-a882-13d018cc8c7b",
+    "headword": "namdi",
+    "frequency": 1295,
+    "references": [
+      "GEN 4:17",
+      "GEN 10:12",
+      "GEN 11:4"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "dad05183-5462-5f31-883c-6366149557f7",
+    "headword": "dai",
+    "frequency": 1268,
+    "references": [
+      "GEN 2:19",
+      "GEN 3:19",
+      "GEN 4:25"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "aa7d2cc9-2d0f-51b3-a1a8-428d0c767f20",
+    "headword": "ba",
+    "frequency": 1267,
+    "references": [
+      "GEN 3:22",
+      "GEN 4:11",
+      "GEN 8:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "b9022fa9-c221-5833-ac21-a248baf17a1e",
+    "headword": "aidungde",
+    "frequency": 1251,
+    "references": [
+      "GEN 2:4",
+      "GEN 6:4",
+      "GEN 6:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "ab872007-921e-5ce6-be6f-a316eda12e2b",
+    "headword": "kegai",
+    "frequency": 1236,
+    "references": [
+      "GEN 2:2",
+      "GEN 2:3",
+      "GEN 5:29"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "5d087a08-62ae-57d7-8c73-d3736e6eb443",
+    "headword": "jisu",
+    "frequency": 1235,
+    "references": [
+      "MAT 1:1",
+      "MAT 1:16",
+      "MAT 1:18"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "12c30c47-c4cc-59ab-9b25-0a5a2130ee5c",
+    "headword": "luzie",
+    "frequency": 1234,
+    "references": [
+      "GEN 3:16",
+      "GEN 17:6",
+      "GEN 17:20"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "bcb9c07a-6ed9-5a84-a513-6bd90d8c310a",
+    "headword": "lulo",
+    "frequency": 1231,
+    "references": [
+      "GEN 1:15",
+      "GEN 4:23",
+      "GEN 9:26"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "c88c50c4-88de-5f52-a261-7ee33fa3aeda",
+    "headword": "mie",
+    "frequency": 1230,
+    "references": [
+      "GEN 8:7",
+      "GEN 8:8",
+      "GEN 8:11"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "7baec414-cb4a-5737-b49b-d08dbe22ad50",
+    "headword": "no",
+    "frequency": 1214,
+    "references": [
+      "GEN 3:11",
+      "GEN 4:6",
+      "GEN 4:9"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  },
+  {
+    "id": "7fdae48e-413c-5581-bfa5-6861b8ca08f7",
+    "headword": "penai",
+    "frequency": 1204,
+    "references": [
+      "GEN 1:28",
+      "GEN 2:24",
+      "GEN 2:25"
+    ],
+    "status": "unreviewed-word-form",
+    "definitions": {
+      "en": "",
+      "hi": ""
+    },
+    "reviewer": ""
+  }
+]

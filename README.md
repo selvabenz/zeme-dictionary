@@ -43,6 +43,8 @@ Unsupported USFM markers, unclosed notes and duplicate verse references stop ext
 
 ## Review and export
 
+Start Keyigumpeule Thou's review with `data/review/first-100-candidates.lift`, containing the 100 most frequent candidate word forms and their Bible examples. It uses the same IDs as the full LIFT file, so import it into the same review project when merging later. The matching JSON file is available for the scripted export workflow. Regenerate this batch and a downloadable review archive with `python -m scripts.prepare_review`.
+
 Copy selected rows from `.local/draft/candidates.json` to `.local/reviewed.json`. Fill `definitions.en`, `definitions.hi`, and `reviewer`; correct `headword` as needed; set `status` to `approved` only after speaker review. Keep the stable `id`. A row currently represents one sense. Multiple senses and morphological relationships should be edited in FLEx; this initial JSON exporter does not yet model them.
 
 ```powershell
