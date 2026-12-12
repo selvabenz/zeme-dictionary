@@ -17,12 +17,18 @@ def validate(root: Path = Path('.')) -> dict:
     xml_ids = [e.get('id') for e in tree.findall('entry')]
     if len(set(ids)) != len(ids) or set(ids) != set(xml_ids):
         raise ValueError('Duplicate or mismatched bundle/LIFT entry IDs')
+    xml_entries = {e.get('id'): e for e in tree.findall('entry')}
     for entry in entries:
         if entry['status'] != 'unreviewed-word-form' or any(entry['definitions'].values()):
             raise ValueError('Draft snapshot includes an unverified meaning or approval')
         for ref in entry['references']:
             if not package['verses'].get(ref):
                 raise ValueError(f'Missing example: {ref}')
+        examples = xml_entries[entry['id']].findall('./sense/example')
+        if [e.get('source') for e in examples] != entry['references']:
+            raise ValueError('LIFT examples differ from bundle references')
+        if any(e.findtext('./form/text') != package['verses'][e.get('source')] for e in examples):
+            raise ValueError('LIFT example text differs from bundle text')
     audit = json.loads((data / 'audit.json').read_text(encoding='utf-8'))
     if len(entries) != audit['candidate_word_forms']:
         raise ValueError('Audit count does not match bundle')

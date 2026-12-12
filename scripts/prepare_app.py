@@ -15,7 +15,7 @@ def prepare(draft: Path, out: Path, reviewed: Path | None = None) -> dict:
             raise ValueError('Use export-reviewed to validate data before bundling reviewed entries')
         # Reuse the authoritative publication validator.
         from scripts.build_dictionary import export_reviewed
-        export_reviewed(reviewed, out.parent / 'validated')
+        export_reviewed(reviewed, out.parent / 'validated', verses)
     used = {r for e in candidates for r in e.get('references', [])}
     missing = used - verses.keys()
     if missing:

@@ -66,6 +66,8 @@ class DictionaryTests(unittest.TestCase):
             self.assertEqual(report['candidate_word_forms'], 1)
             tree = ET.parse(out / 'DRAFT-candidates.lift')
             self.assertFalse(tree.findall('.//definition'))
+            self.assertEqual(tree.find('.//example').get('source'), 'GEN 1:1')
+            self.assertEqual(tree.find('.//example/form/text').text, 'Example example.')
             entries = json.loads((out / 'candidates.json').read_text(encoding='utf-8'))
             reviewed = root / 'reviewed.json'
             reviewed.write_text(json.dumps(entries), encoding='utf-8')

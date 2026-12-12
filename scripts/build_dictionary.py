@@ -128,7 +128,7 @@ def glossary_entries(text: str, filename: str) -> list[dict]:
     return result
 
 
-def lift(entries: list[dict], path: Path, draft: bool) -> None:
+def lift(entries: list[dict], path: Path, draft: bool, verses: dict[str, str] | None = None) -> None:
     root = ET.Element("lift", {"version": "0.13", "producer": "zeme-dictionary"})
     for item in entries:
         entry = ET.SubElement(root, "entry", {"id": item["id"], "guid": item["id"]})
@@ -139,11 +139,20 @@ def lift(entries: list[dict], path: Path, draft: bool) -> None:
             ET.SubElement(ET.SubElement(note, "form", {"lang": "en"}), "text").text = (
                 "DRAFT corpus word form; meaning, lemma, word boundaries and part of speech unreviewed. "
                 f"Count: {item['frequency']}. References: {', '.join(item['references'])}.")
-        else:
+        sense = None
+        if not draft:
             sense = ET.SubElement(entry, "sense", {"id": str(uuid.uuid5(NAMESPACE, item["id"] + ":sense"))})
             definition = ET.SubElement(sense, "definition")
             for lang, meaning in item["definitions"].items():
                 ET.SubElement(ET.SubElement(definition, "form", {"lang": lang}), "text").text = meaning
+        if verses:
+            for reference in item.get("references", []):
+                if reference not in verses:
+                    raise ValueError(f"Missing example verse: {reference}")
+                if sense is None:
+                    sense = ET.SubElement(entry, "sense", {"id": str(uuid.uuid5(NAMESPACE, item["id"] + ":sense"))})
+                example = ET.SubElement(sense, "example", {"source": reference})
+                ET.SubElement(ET.SubElement(example, "form", {"lang": "nzm"}), "text").text = verses[reference]
     ET.indent(root)
     ET.ElementTree(root).write(path, encoding="utf-8", xml_declaration=True)
 
@@ -190,7 +199,8 @@ def build(source: Path, out: Path) -> dict:
     for name, value in [("source-manifest", manifest), ("verses", verses), ("candidates", candidates),
                         ("glossary-draft", glossary), ("findings", findings)]:
         write_json(out / (name + ".json"), value)
-    lift(candidates, out / "DRAFT-candidates.lift", draft=True)
+    lift(candidates, out / "DRAFT-candidates.lift", draft=True,
+         verses={v['reference']: v['text'] for v in verses})
     report = {"source_files": len(files), "bible_books": len({v['book'] for v in verses}),
               "verse_records": len(verses), "word_tokens": sum(counts.values()),
               "candidate_word_forms": len(candidates), "glossary_entries": len(glossary),
@@ -200,7 +210,7 @@ def build(source: Path, out: Path) -> dict:
     return report
 
 
-def export_reviewed(reviewed: Path, out: Path) -> int:
+def export_reviewed(reviewed: Path, out: Path, verses: dict[str, str] | None = None) -> int:
     entries = json.loads(reviewed.read_text(encoding="utf-8"))
     if not isinstance(entries, list) or not entries:
         raise ValueError("A nonempty list of reviewed entries is required")
@@ -223,7 +233,7 @@ def export_reviewed(reviewed: Path, out: Path) -> int:
         ids.add(item["id"])
         heads.add(key)
     out.mkdir(parents=True, exist_ok=True)
-    lift(entries, out / "zeme-dictionary.lift", draft=False)
+    lift(entries, out / "zeme-dictionary.lift", draft=False, verses=verses)
     write_json(out / "dictionary.json", entries)
     return len(entries)
 
@@ -237,11 +247,15 @@ def main() -> None:
     export = sub.add_parser("export-reviewed")
     export.add_argument("--input", type=Path, required=True)
     export.add_argument("--out", type=Path, default=Path(".local/release"))
+    export.add_argument("--verses", type=Path, help="Optional extracted verses.json for LIFT examples")
     args = parser.parse_args()
     if args.command == "extract":
         print(json.dumps(build(args.source, args.out), indent=2))
     else:
-        print(f"Exported {export_reviewed(args.input, args.out)} reviewed entries")
+        verses = None
+        if args.verses:
+            verses = {v['reference']: v['text'] for v in json.loads(args.verses.read_text(encoding='utf-8'))}
+        print(f"Exported {export_reviewed(args.input, args.out, verses)} reviewed entries")
 
 
 if __name__ == "__main__":

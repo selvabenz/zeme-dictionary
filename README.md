@@ -17,7 +17,7 @@ The original Bible files stay at `D:\Zeme`. Published derived data is in `data/d
 ## Project plan
 
 1. **Extract and audit:** preserve the originals; read UTF-8 USFM; exclude notes, headings and introductions from verse counts; retain references and Unicode; identify source anomalies.
-2. **Build the lexicon:** Zeme speakers select headwords, restore preferred capitalisation, group inflections, separate names and loanwords, distinguish senses, and add English and Hindi meanings. Begin with frequent words and the source glossary. No meaning is inferred solely from frequency or English Bible alignment.
+2. **Build the lexicon:** Keyigumpeule Thou will review the Zeme entries. Use the FLEx built-in starter/concept list as elicitation prompts. Zeme speakers select headwords, restore preferred capitalisation, group inflections, separate names and loanwords, distinguish senses, and add English and Hindi meanings. Begin with frequent words and the source glossary. Concept prompts are not verified translations of Zeme Bible words. No meaning is inferred solely from frequency or English Bible alignment.
 3. **Review in FLEx:** import draft candidates into a separate new project, using Zeme (`nzm`) as the vernacular writing system and English/Hindi as analysis languages. Check sample entries before importing all candidates. A FLEx import on a real installation still needs verification.
 4. **Community review:** check at least a first set of 100 entries with named reviewers; expand to ordinary Nagaland community vocabulary absent from the Bible. Record reviewer and approval for each sense. Add pronunciation recordings only when speakers and permissions are available.
 5. **Android preview and release:** build an installable preview APK, test search, Hindi rendering, saved words and offline startup on Android devices; then produce a release signed with a publisher-controlled key. Preserve that key for future updates. Google Play distribution is a later step.
@@ -43,7 +43,7 @@ Unsupported USFM markers, unclosed notes and duplicate verse references stop ext
 Copy selected rows from `.local/draft/candidates.json` to `.local/reviewed.json`. Fill `definitions.en`, `definitions.hi`, and `reviewer`; correct `headword` as needed; set `status` to `approved` only after speaker review. Keep the stable `id`. A row currently represents one sense. Multiple senses and morphological relationships should be edited in FLEx; this initial JSON exporter does not yet model them.
 
 ```powershell
-python scripts/build_dictionary.py export-reviewed --input .local/reviewed.json
+python scripts/build_dictionary.py export-reviewed --input .local/reviewed.json --verses .local/draft/verses.json
 python -m scripts.prepare_app --reviewed .local/reviewed.json
 ```
 

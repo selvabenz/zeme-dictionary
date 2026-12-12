@@ -4,7 +4,8 @@
   "audience": "Zeme community in Nagaland",
   "release_channel": "downloadable Android APK first",
   "publisher": null,
-  "linguistic_reviewers": [],
+  "linguistic_reviewers": ["Keyigumpeule Thou"],
+  "concept_list": "FLEx built-in starter/concept list; to be used as elicitation prompts, not as verified Zeme translations",
   "bible_source": {
     "local_path": "D:\\Zeme",
     "attribution_observed": "Benreu Bible Project -Zeme (GLO header)",
