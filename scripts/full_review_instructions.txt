@@ -1,0 +1,121 @@
+ZEME DICTIONARY — COMPLETE OFFLINE REVIEW PACKAGE
+For Keyigumpeule Thou
+Prepared: 12 December 2026
+
+START HERE
+==========
+Extract the entire ZIP to a normal folder on your computer. Keep the folder
+together. No internet connection or Python is needed to use its review data.
+FLEx must already be installed on a compatible Windows computer. This package
+contains data, not the FLEx installer. Please check that FLEx opens before
+travelling or sending the computer to a location without internet.
+
+WHAT IS INCLUDED
+================
+- FULL-DRAFT-12123-WORDS.lift: every extracted candidate word form, stable
+  entry IDs, frequency notes, and up to three sample Bible verses per entry.
+- OPEN-OFFLINE-REFERENCE.html: searchable reference for every candidate word,
+  every occurrence verse, the full Bible verse corpus, glossary explanations,
+  and English/Hindi FLEx concept prompts. Double-click to open in Chrome,
+  Edge or Firefox. It works without internet. It does not save edits.
+- ALL-WORDS-ALPHABETICAL.txt: every candidate word and its occurrence count.
+- ALL-WORDS-BY-FREQUENCY.txt: the same complete set, frequent words first.
+- ALL-WORDS-ALL-VERSE-REFERENCES.txt: complete verse-reference concordance;
+  each verse is listed once per word even if the word occurs repeatedly.
+- SOURCE-GLOSSARY.txt: every source glossary explanation, readable offline.
+- FLEX-CONCEPTS-EN-HI.txt: all available English/Hindi concept prompts.
+- data/: full candidate JSON, all verse records, full concordance index,
+  glossary, concepts, source hashes, audit findings and project metadata.
+- upstream-flex/: original bilingual concept source and its LGPL licence.
+- ANDROID-PREVIEW.apk, when present: optional read-only phone reference app.
+  It has only three sample references per word; use the HTML reference for
+  the exhaustive concordance. Phone saved words are not dictionary edits.
+- MANIFEST.json: counts, file sizes and SHA-256 checksums for this package.
+
+The extraction contains 12,123 word forms, 31,103 verse records from 66 Bible
+books, 157 glossary entries and 1,792 concept domains. The word count is a
+corpus inventory, not a count of verified dictionary headwords. All English
+and Hindi lexical definitions are awaiting review. FLEx concept translations
+are prompts, not automatic meanings of the extracted Zeme words.
+
+IMPORT THE COMPLETE WORD SET INTO FLEx
+=====================================
+1. Create a separate FLEx project named Zeme Dictionary Review.
+2. Set Zeme (language code nzm) as the vernacular writing system. Add English
+   (en) and Hindi (hi) as analysis writing systems.
+3. Choose File > Import > LIFT Lexicon and select
+   FULL-DRAFT-12123-WORDS.lift in the top-level folder.
+4. Import into this new project. Inspect several entries and their examples
+   after import. Read the FLEx import log if it reports issues. The file has
+   passed the official LIFT 0.13 schema, but import into a real FLEx installation
+   has not yet been tested by the project builder.
+5. If you previously imported the 100-word batch and already edited it, first
+   make a project backup. Those entries share their IDs with the full set.
+   Merge while preserving your existing edits; do not overwrite reviewed
+   definitions with blank draft fields. Do not make two independent projects
+   with overlapping edits unless you intend to merge them later.
+
+WHAT TO REVIEW FOR EACH WORD
+===========================
+- Is it a correctly spelled Zeme word? Check capitalisation and diacritics.
+- Is it a root, an inflected form, a compound, a borrowed word, or a name?
+- Which forms should be grouped under one headword? Keep distinct meanings
+  as separate senses. Use FLEx's lexical and morphological tools for changes.
+- Add the English and Hindi meanings for each sense. If uncertain, leave a
+  note and keep the entry pending; do not guess just to fill an empty field.
+- Add part of speech, semantic domain, and local usage information where known.
+- Check whether the sample Bible verse illustrates the intended meaning.
+  The reference page provides every occurrence verse for more context.
+- Record reviewer, date, and decision in an appropriate FLEx note field:
+  approved / revise / unsure / proper name / merge / exclude. These are
+  suggested decisions, not preconfigured FLEx fields.
+- Add ordinary community vocabulary missing from the Bible using the concept
+  prompts. New entries created in FLEx should retain FLEx-generated IDs.
+
+Suggested order: frequent words first, then the remaining alphabetical list,
+then the source glossary and semantic domains for vocabulary gaps. You have
+the entire set now; the first 100 words are not a limit on your review.
+
+REFERENCE AND SOURCE CAUTIONS
+============================
+The token inventory combines upper/lower case and apostrophe variants and
+preserves umlauts and internal hyphens. Original case remains in verse text.
+It does not identify lemmas, names or word boundaries linguistically.
+The complete verse corpus excludes headings, introductions, footnotes and
+cross-reference notes. Verse text is cleaned of USFM markup and whitespace
+is normalised. Frequencies count verse-body tokens only.
+The glossary mixes headword languages. Check the language of each label;
+do not assume every label is Zeme.
+Hindi prompts are included only where the upstream translation is approved.
+Missing Hindi prompts stay empty. Example-word lists across languages are
+not aligned word for word.
+Two source lines contain unexpected Cyrillic characters and 25 files have
+English template headers. See data/findings.json before correcting them.
+Bible publishing permission was confirmed by the project owner. Exact Bible
+copyright wording and the app publisher name are still to be supplied.
+
+SAVE, BACK UP AND RETURN THE WHOLE REVIEW
+=======================================
+Save normally in FLEx. At the end of each review session, use FLEx's project
+backup command. Keep dated copies on a second device or USB drive. Include
+linked media when backing up if you add recordings or images. Avoid working
+directly from a USB drive; copy the project to the computer and back it up.
+
+When ready to send work back, send all of the following in one ZIP:
+1. The latest complete FLEx project backup (.fwbackup).
+2. File > Export > Full Lexicon (LIFT), including the .lift-ranges file and
+   any media folders that FLEx writes alongside the .lift file.
+3. Any new audio/images with permission information.
+4. A short text file naming the reviewer, review dates, completed sections,
+   uncertain words, spelling decisions, and entries needing further work.
+
+Do not return only this original ZIP: it contains the unedited draft.
+Do not send only the original LIFT file unless it was exported again after
+your edits. Back up your edited FLEx project before doing any later import.
+
+WHAT 'COMPLETE' MEANS
+====================
+All candidate word forms from the supplied Bible verse corpus are included,
+and all occurrence verses are indexed. This is not all vocabulary in the
+Zeme language. Community vocabulary, pronunciations, senses and reliable
+English/Hindi meanings need review and expansion.

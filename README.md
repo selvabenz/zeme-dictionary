@@ -6,6 +6,8 @@ A Zeme–English–Hindi dictionary project for the Zeme community in Nagaland, 
 
 [Download the Android preview APK](https://github.com/selvabenz/zeme-dictionary/releases/download/v0.1.0-preview/zeme-dictionary-0.1.0-preview.apk) · [Download the draft FLEx LIFT lexicon](https://github.com/selvabenz/zeme-dictionary/releases/download/v0.1.0-preview/DRAFT-candidates.lift) · [Release details and checksums](https://github.com/selvabenz/zeme-dictionary/releases/tag/v0.1.0-preview)
 
+**Remote reviewer: [download the COMPLETE offline review package](https://github.com/selvabenz/zeme-dictionary/releases/download/v0.1.0-preview/zeme-dictionary-FULL-offline-review-v1.zip).** This includes all 12,123 candidates in FLEx LIFT, the full 31,103-verse corpus, every word-to-verse association, a searchable offline HTML reference, readable text lists, glossary, English/Hindi concept prompts, optional Android preview, source records, checksums, and offline import/backup/return instructions. Extract the ZIP and read `Zeme-Full-Review/START-HERE.txt`. FLEx itself must be installed separately before going offline. The previous 100-word package is only a starter subset.
+
 ## What is available
 
 - 12,123 draft word forms from 66 Bible books, with frequency and up to three verse references each.
@@ -44,6 +46,8 @@ Unsupported USFM markers, unclosed notes and duplicate verse references stop ext
 ## Review and export
 
 Start Keyigumpeule Thou's review with `data/review/first-100-candidates.lift`, containing the 100 most frequent candidate word forms and their Bible examples. It uses the same IDs as the full LIFT file, so import it into the same review project when merging later. The matching JSON file is available for the scripted export workflow. Regenerate this batch and a downloadable review archive with `python -m scripts.prepare_review`.
+
+For a single transfer to a remote reviewer, use the complete offline package instead. Rebuild it after corpus extraction with `python -m scripts.prepare_full_review --apk build/release/zeme-dictionary-0.1.0-preview.apk` (omit `--apk` to exclude the phone app). The full concordance is checked against every candidate frequency and uses every verse, without the three-example limit. The LIFT retains three examples per entry for manageable FLEx imports; the full concordance and HTML provide the additional occurrences. The HTML is reference-only; save edits in FLEx and return an exported lexicon plus a project backup.
 
 Copy selected rows from `.local/draft/candidates.json` to `.local/reviewed.json`. Fill `definitions.en`, `definitions.hi`, and `reviewer`; correct `headword` as needed; set `status` to `approved` only after speaker review. Keep the stable `id`. A row currently represents one sense. Multiple senses and morphological relationships should be edited in FLEx; this initial JSON exporter does not yet model them.
 

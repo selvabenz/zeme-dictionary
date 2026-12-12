@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 from scripts.build_dictionary import build, export_reviewed, glossary_entries, parse_book, words
 from scripts.prepare_app import prepare
 from scripts.prepare_concepts import concepts
+from scripts.prepare_full_review import concordance
 
 TEMP_ROOT = Path(__file__).resolve().parents[1] / '.local' / 'test-tmp'
 TEMP_ROOT.mkdir(parents=True, exist_ok=True)
@@ -28,6 +29,21 @@ def test_directory():
 
 
 class DictionaryTests(unittest.TestCase):
+    def test_full_concordance_is_not_capped_and_deduplicates_within_verse(self):
+        verses = [{'reference': f'GEN 1:{i}', 'text': 'Word word.' if i == 1 else 'Word.'}
+                  for i in range(1, 6)]
+        self.assertEqual(concordance([{'headword': 'word', 'frequency': 6}], verses),
+                         {'word': [0, 1, 2, 3, 4]})
+
+    def test_full_concordance_rejects_missing_words_or_wrong_counts(self):
+        verse = [{'reference': 'GEN 1:1', 'text': 'One two.'}]
+        with self.assertRaises(ValueError):
+            concordance([{'headword': 'one', 'frequency': 1}], verse)
+        with self.assertRaises(ValueError):
+            concordance([{'headword': 'one', 'frequency': 2}, {'headword': 'two', 'frequency': 1}], verse)
+        with self.assertRaises(ValueError):
+            concordance([{'headword': 'one', 'frequency': 1}], verse + verse)
+
     def test_notes_headings_and_poetry(self):
         records, _ = parse_book(r'''\id GEN
 \c 1
