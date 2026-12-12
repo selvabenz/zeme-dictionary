@@ -1,0 +1,32 @@
+[
+  {
+    "ID": "Mzieme",
+    "Name": "Mzieme",
+    "Glottocode": "mzie1235",
+    "Glottolog_Name": "Mzieme Naga",
+    "ISO639P3code": "nme",
+    "Macroarea": "Eurasia",
+    "Latitude": "25.5167",
+    "Longitude": "93.75",
+    "Family": "Sino-Tibetan",
+    "STEDT_Name": "Mzieme",
+    "SubGroup": "Zemeic",
+    "Coverage": "581",
+    "Area": "India"
+  },
+  {
+    "ID": "Zeme",
+    "Name": "Zeme",
+    "Glottocode": "zeme1240",
+    "Glottolog_Name": "Zeme Naga",
+    "ISO639P3code": "nzm",
+    "Macroarea": "Eurasia",
+    "Latitude": "25.1833",
+    "Longitude": "93.2",
+    "Family": "Sino-Tibetan",
+    "STEDT_Name": "Zeme",
+    "SubGroup": "Zemeic",
+    "Coverage": "834",
+    "Area": "India"
+  }
+]

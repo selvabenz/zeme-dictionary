@@ -1,0 +1,47 @@
+{
+  "Marrison1967-Lexibank": {
+    "title":"The classification of the Naga languages of North-East India",
+    "author":"Geoffrey Edward Marrison", "year":1967,
+    "edition":"STEDT digitisation; Lexibank CLDF edition, commit cb0c20a05d1729852162b50d3563f8640f87eaab",
+    "url":"https://github.com/lexibank/marrisonnaga/tree/cb0c20a05d1729852162b50d3563f8640f87eaab",
+    "license":"CC-BY-4.0 for the dataset; included in vendor/marrison",
+    "access":"Original CLDF tables, transcription notes and metadata inspected",
+    "varieties":["Mzieme (nme)","Zeme (nzm)"],
+    "limitation":"Village identity and correspondence to this Bible are not confirmed. Spelling matches can be homographs. Some segment interpretations are flagged as uncertain upstream."
+  },
+  "Matisoff1995": {
+    "title":"Sino-Tibetan Numerals and the Play of Prefixes", "author":"James A. Matisoff", "year":1995,
+    "url":"https://stedt.johnblowe.com/pdf/JAM/Matisoff_1995_ST-numerals.pdf",
+    "access":"Primary PDF read; printed pages153-154 and226 visually inspected",
+    "locators":["pp.153-154, section3.5212(a), combining tens","p.226, tableC, Mzieme/Zeme numeral comparison"],
+    "limitation":"Comparative historical description, not a pronunciation dictionary for the supplied Bible. It distinguishes the independent ten form from the combining tens element; do not assert they are the same lexeme. Full PDF not redistributed."
+  },
+  "Chanu2016": {
+    "title":"Numerals in Zeme", "author":"Sapam Sangita Chanu", "year":2016,
+    "publication":"Language in India16(7):189-205",
+    "url":"https://www.languageinindia.com/july2016/sangitachanuzemenumerals.pdf",
+    "access":"Primary PDF inspected",
+    "variety":"Tousem subdivision, Tamenglong, Manipur (paper's stated focus)",
+    "limitation":"Different variety from a possible Benreu Bible; do not transfer segment mappings, ordinal affixes or grammar universally. Paper also contains example/gloss inconsistencies. Full PDF not redistributed."
+  },
+  "Chanu2017": {
+    "title":"A descriptive grammar of Zeme", "author":"Sapam Sangita Chanu", "year":2017,
+    "url":"https://shodhganga.inflibnet.ac.in/handle/10603/293382",
+    "access":"Repository access denied; full text NOT inspected or used for entry annotations"
+  },
+  "YapPhonology": {
+    "title":"A Phonology of Zeme", "author":"Valerie Yap Ee Sun",
+    "url":"https://dr.ntu.edu.sg/handle/10356/138332",
+    "access":"Repository requires human verification; full text NOT inspected or used for entry annotations"
+  },
+  "FLExLIFT2026": {
+    "title":"Technical Notes on LIFT used in FLEx", "author":"Ken Zook", "date":"2026-02-10",
+    "url":"https://downloads.languagetechnology.org/fieldworks/Documentation/Technical%20Notes%20on%20LIFT%20used%20in%20FLEx.pdf",
+    "access":"Primary documentation inspected for pronunciation and _component-lexeme relation mapping"
+  },
+  "BibleCatalogueComparator": {
+    "url":"https://arc.dbs.org/data/scripture/NMEBCS/",
+    "access":"Catalogue inspected; lists a Northern Zeme/Mzieme Benreu Bible",
+    "limitation":"Not proved to be the exact edition of D:/Zeme. Project owner requested on2026-12-12 that the variety remain unconfirmed. No language-code or copyright metadata was automatically replaced."
+  }
+}

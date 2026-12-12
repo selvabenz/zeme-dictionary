@@ -28,7 +28,7 @@ def concordance(entries: list[dict], verses: list[dict]) -> dict[str, list[int]]
     return {w: index[w] for w in sorted(index)}
 
 
-def prepare(verses_path: Path, destination: Path, apk: Path | None = None) -> Path:
+def prepare(verses_path: Path, destination: Path, apk: Path | None = None, research: Path | None = None) -> Path:
     package = json.loads(Path('data/draft/dictionary.json').read_text(encoding='utf-8'))
     entries = package['entries']
     verses = json.loads(verses_path.read_text(encoding='utf-8'))
@@ -62,6 +62,34 @@ def prepare(verses_path: Path, destination: Path, apk: Path | None = None) -> Pa
             shutil.copyfile(source, upstream / source.name)
     if apk:
         shutil.copyfile(apk, destination / 'ANDROID-PREVIEW.apk')
+    research_data=[]
+    source_only=[]
+    if research:
+        for folder,target in [(research,destination/'research'),(Path('vendor/marrison'),destination/'upstream-marrison')]:
+            target.mkdir(exist_ok=True)
+            for path in folder.iterdir():
+                if path.is_file():
+                    shutil.copyfile(path,target/path.name)
+        research_data=json.loads((research/'annotations.json').read_text(encoding='utf-8'))
+        source_only=json.loads((research/'source-only-entries.json').read_text(encoding='utf-8'))
+        instructions=(destination/'START-HERE.txt').read_text(encoding='utf-8')
+        (destination/'START-HERE.txt').write_text(
+            'VERSION 2 — RESEARCH PROPOSALS INCLUDED\n\n'
+            'Read research/REVIEW-GUIDE.txt first. For the research review, import\n'
+            'research/RESEARCH-DRAFT.lift into a separate NEW FLEx project.\n'
+            'It has all 12,123 corpus candidates plus one source-only numeral-sense\n'
+            'hypothesis. Grammar, IPA and relationship additions are PROPOSED.\n'
+            'Original unannotated FULL-DRAFT-12123-WORDS.lift is also retained.\n'
+            'The HTML now displays proposed research beside each word. The included\n'
+            'Android preview is unchanged and does not display the new research.\n'
+            'The Bible variety remains unconfirmed. No recordings or speaker\n'
+            'approvals are included. Do not treat inferred forms as verified.\n\n'+instructions,encoding='utf-8-sig')
+        lines=['RESEARCH PROPOSALS — NO SPEAKER APPROVALS','']
+        for ann in research_data:
+            if not any(ann[k] for k in ['source_matches','grammar_suggestions','pronunciation_suggestions','morphology_suggestions','matching_conflicts']):
+                continue
+            lines.extend([ann['headword']+' | '+ann['entry_id'],json.dumps(ann,ensure_ascii=False,indent=2),''])
+        (destination/'RESEARCH-ANNOTATIONS.txt').write_text('\n'.join(lines),encoding='utf-8-sig')
 
     alphabetical = sorted(entries, key=lambda e: e['headword'])
     frequent = sorted(entries, key=lambda e: (-e['frequency'], e['headword']))
@@ -83,17 +111,21 @@ def prepare(verses_path: Path, destination: Path, apk: Path | None = None) -> Pa
         lines.append('')
     (destination / 'FLEX-CONCEPTS-EN-HI.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8-sig')
 
-    browser_data = {'words': entries, 'verses': verses, 'concordance': index, 'glossary': glossary, 'concepts': concepts}
+    browser_data = {'words': entries, 'verses': verses, 'concordance': index, 'glossary': glossary, 'concepts': concepts,
+                    'research':{a['entry_id']:a for a in research_data},'sourceonly':source_only}
     payload = json.dumps(browser_data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
     template = Path('scripts/full_review.html').read_text(encoding='utf-8')
     if template.count('__DATA__') != 1:
         raise ValueError('Offline reference template must have exactly one data placeholder')
     (destination / 'OPEN-OFFLINE-REFERENCE.html').write_text(template.replace('__DATA__', payload), encoding='utf-8')
-    manifest = {'edition': 'Full offline corpus review v1', 'prepared': '2026-12-12',
+    version='v2' if research else 'v1'
+    manifest = {'edition': 'Full offline corpus review '+version, 'prepared': '2026-12-12',
                 'reviewer': 'Keyigumpeule Thou', 'candidate_word_forms': len(entries),
                 'verse_records': len(verses), 'word_tokens': sum(e['frequency'] for e in entries),
                 'word_to_verse_links': sum(map(len, index.values())), 'glossary_entries': len(glossary),
                 'concept_domains': len(concepts),
+                'source_only_research_senses':len(source_only),
+                'research_status':'Unapproved proposals; variety unconfirmed' if research else 'No research annotations included',
                 'concordance_format': 'headword -> zero-based indices into data/all-verses.json; one index per verse',
                 'lift_examples': 'Up to three per entry; all occurrence verses are in the full concordance and HTML reference',
                 'files': []}
@@ -102,7 +134,7 @@ def prepare(verses_path: Path, destination: Path, apk: Path | None = None) -> Pa
             manifest['files'].append({'path': path.relative_to(destination).as_posix(), 'bytes': path.stat().st_size,
                                       'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
     write_json(destination / 'MANIFEST.json', manifest)
-    archive = destination.parent / 'zeme-dictionary-FULL-offline-review-v1.zip'
+    archive = destination.parent / ('zeme-dictionary-FULL-offline-review-'+version+'.zip')
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as output:
         for path in sorted(destination.rglob('*')):
             if path.is_file():
@@ -123,5 +155,6 @@ if __name__ == '__main__':
     parser.add_argument('--verses', type=Path, default=Path('.local/draft/verses.json'))
     parser.add_argument('--destination', type=Path, default=Path('build/full-review'))
     parser.add_argument('--apk', type=Path)
+    parser.add_argument('--research',type=Path,help='Optional research annotations folder for version2 package')
     args = parser.parse_args()
-    prepare(args.verses, args.destination, args.apk)
+    prepare(args.verses, args.destination, args.apk,args.research)

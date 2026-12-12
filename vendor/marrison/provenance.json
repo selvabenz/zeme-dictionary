@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/lexibank/marrisonnaga",
+  "commit": "cb0c20a05d1729852162b50d3563f8640f87eaab",
+  "retrieved": "2026-12-12",
+  "license": "CC-BY-4.0",
+  "transformation": "Filter language IDs exactly Mzieme and Zeme; join English concept label by Parameter_ID; preserve all original row fields.",
+  "input_sha256": {
+    "cldf-forms.csv": "4b49c145a73ac8edde74197edd60abd34a6469e7463c55316513db88917c41e7",
+    "cldf-languages.csv": "e57248375092a2b809c1f7e708004ae906aca73130b5dcf17384d5330be1c2fb",
+    "cldf-parameters.csv": "2151750adb09660662300aa6fcb03868ce0b551b902da2fe2f97a6d39609196a"
+  }
+}

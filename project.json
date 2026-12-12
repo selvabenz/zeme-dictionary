@@ -17,6 +17,8 @@
       "evidence": "Project owner answered: Yes, including Bible example sentences"
     }
   },
-  "linguistic_status": "Extracted candidates; English and Hindi meanings not yet reviewed",
+  "variety_status": "Unconfirmed at project owner's explicit request, 2026-12-12; retain nzm provisionally",
+  "linguistic_status": "Extracted candidates plus limited unapproved research proposals; English and Hindi meanings not yet reviewed",
+  "research_status": "130 entries with proposed POS; 319 with source IPA suggestions; 6 proposed numeral compounds; 1 source-alternative hypothesis; no speaker approvals or recordings",
   "distribution_status": "Community review preview; not a completed trilingual dictionary"
 }

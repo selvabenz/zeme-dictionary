@@ -1,0 +1,28 @@
+{
+  "corpus_entries": 12123,
+  "source_only_entries": 1,
+  "entries_with_source_matches": 320,
+  "source_matches": 394,
+  "entries_with_pos_proposals": 130,
+  "pos_proposals": 161,
+  "entries_with_ipa_suggestions": 319,
+  "complex_form_proposals": 6,
+  "variant_proposals": 1,
+  "quarantined_records": [
+    {
+      "record_id": "Mzieme-648_seventy-1",
+      "reason": "hena is mapped to seventy here, but also to seven in Mzieme-646_seven-1 and Matisoff1995 p.226. Quarantined from gloss/POS/IPA proposals pending source correction."
+    }
+  ],
+  "speaker_approved_analyses": 0,
+  "blocked_surface_matches": [
+    {
+      "word": "madai",
+      "reason": "The only Bible occurrences, GEN10:2 and1CH1:5, are the proper name Madai. Do not project the historical numeral four onto this corpus entry merely because casefolded spelling matches."
+    }
+  ],
+  "audio_recordings": 0,
+  "global_ipa_converter": null,
+  "status": "proposed-needs-dialect-and-speaker-review",
+  "language_code": "nzm retained; variety explicitly unconfirmed at project owner request"
+}

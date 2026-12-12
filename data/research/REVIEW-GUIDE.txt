@@ -1,0 +1,54 @@
+RESEARCH ADDITIONS — UNAPPROVED PROPOSALS
+
+Import RESEARCH-DRAFT.lift into a NEW, separate FLEx research review project.
+It includes the original 12,123 Bible candidates and preserves their IDs,
+plus one separate source-only numeral-sense hypothesis madai (four).
+Do not import this file over reviewed work without making a backup and
+checking merge behaviour. The original unannotated LIFT is also provided.
+
+In FLEx the new grammar categories are explicitly named 'Verb (PROPOSED)'
+and 'Numeral (PROPOSED)'. These are research placeholders, not a completed
+Zeme grammar or parser configuration. Proposed analyses have separate
+senses so the original unanalysed example sense is retained. Source meaning
+prompts are in notes; they are not claimed as confirmed English/Hindi glosses.
+Read each sense's note, source record and Bible context before accepting it.
+
+Pronunciation entries are SOURCE-TRANSFER SUGGESTIONS. Their location labels
+and entry notes say they are unverified. No recordings were supplied, no
+speaker pronunciation was recorded, and tone was not inferred. No general
+Zeme text-to-IPA converter has been validated. Source forms with ambiguous
+slash-marked sound segments do not get automatically generated IPA.
+Deleting a suggestion is preferable to treating a wrong dialect as verified.
+
+Complex and variant relation type names begin PROPOSED. Only a small cited
+numeral family has structural relation links. Source-delimited word parts
+elsewhere are evidence for investigation, not automatically asserted roots,
+compounds, derivations or inflections. No productive affix stripping was run.
+The madai/mdai numeral relationship is a proposed source alternative. Bible
+madai occurs in the genealogy as the proper name Madai. That corpus entry
+is flagged as a rejected numeral match. The separate proposed numeral entry
+has zero Bible attestation for its numeral sense; do not merge it with the name.
+Compound relations target proposed numeral/component SENSES, not every
+meaning of their component spellings. The independent kerei and
+combining riak- are NOT automatically linked as variants of one lexeme.
+
+The Bible variety remains UNCONFIRMED at the owner's request. The original
+vernacular code nzm is retained. The historical Mzieme matches use source
+code nme and are marked for dialect review; the Zeme source data is retained
+as a comparator. Do not change writing systems solely on this research.
+
+Every corpus candidate has an annotation record. Empty suggestion lists
+mean NOT ANALYSED / NO SUPPORTED PROPOSAL, not 'the word has no grammar'.
+See summary.json for exact coverage. Most entries still require analysis.
+The conflicting Mzieme hena/seventy record is quarantined. Corpus homographs
+remain possible; seven is not the meaning of every occurrence of hena.
+
+For each proposal, confirm or correct: Bible sense, part of speech, lemma,
+citation form, root/affix boundaries, pronunciation, tone and dialect.
+Record the reviewer, date and evidence in FLEx notes. Add recordings only
+with permission; record speaker variety and clip filenames. Once accepted,
+replace PROPOSED categories/types with the appropriate actual FLEx category.
+Export a Full Lexicon LIFT and a complete project backup after review.
+
+This research is a seed annotation pass. It does not complete all grammar,
+pronunciation, inflection, derivation, variant or word-sense analyses.

@@ -1,0 +1,32 @@
+{
+  "status": "proposals-only; no speaker approvals",
+  "numerals": [
+    {"word":"ket","value":1,"source_form":"ket","corpus_reference":"GEN 2:21"},
+    {"word":"kena","value":2,"source_form":"kena","corpus_reference":"GEN 1:16"},
+    {"word":"kecum","value":3,"source_form":"ketsum","corpus_reference":"GEN 18:6","alignment":"Proposed ts/c correspondence; not an exact transcription match"},
+    {"word":"mdai","value":4,"source_form":"mdai","corpus_reference":"GEN 2:10"},
+    {"word":"mengei","value":5,"source_form":"mengei","corpus_reference":"GEN 11:11"},
+    {"word":"herok","value":6,"source_form":"heruk","corpus_reference":"GEN 7:6","alignment":"Proposed u/o correspondence; not an exact transcription match"},
+    {"word":"hena","value":7,"source_form":"hena","corpus_reference":"GEN 4:15"},
+    {"word":"heset","value":8,"source_form":"heset","corpus_reference":"GEN 17:12"},
+    {"word":"hekui","value":9,"source_form":"hekui","corpus_reference":"GEN 17:24"},
+    {"word":"kerei","value":10,"source_form":"kerei","corpus_reference":"GEN 18:32"}
+  ],
+  "compounds": [
+    {"word":"riakdai","components":["riak","dai"],"value":40,"source_form":"riakdai","locator":"Matisoff1995 pp.153-154, section 3.5212(a)","basis":"Published compound, exact surface match; independent component senses still need review"},
+    {"word":"riakngei","components":["riak","ngei"],"value":50,"source_form":"riangngei","locator":"Matisoff1995 p.154, footnote142","basis":"Proposed Bible orthography alignment; source describes nasal assimilation"},
+    {"word":"riakherok","components":["riak","herok"],"value":60,"source_form":"riakheruk","locator":"Matisoff1995 pp.153-154","basis":"Proposed u/o alignment with published Mzieme compound"},
+    {"word":"riakhena","components":["riak","hena"],"value":70,"source_form":null,"locator":"Matisoff1995 pp.153-154,226; Chanu2016 pp.195-198","basis":"Corpus-supported extension of published numeral pattern; not an exact published Mzieme form in these tables"},
+    {"word":"riakheset","components":["riak","heset"],"value":80,"source_form":null,"locator":"Matisoff1995 pp.153-154,226; Chanu2016 pp.195-198","basis":"Corpus-supported extension of published numeral pattern; not an exact published Mzieme form in these tables"},
+    {"word":"riakhekui","components":["riak","hekui"],"value":90,"source_form":null,"locator":"Matisoff1995 pp.153-154,226; Chanu2016 pp.195-198","basis":"Corpus-supported extension of published numeral pattern; not an exact published Mzieme form in these tables"}
+  ],
+  "alternative_forms": [
+    {"word":"madai","main":"mdai","value":4,"source_only_sense":true,"locator":"Matisoff1995 p.226; Marrison1967 Mzieme-293_four-1/-2","basis":"Published alternatives for four. Bible madai occurs only in the Madai genealogy contexts GEN10:2 and1CH1:5, so the numeral madai is a separate source-only hypothesis, NOT an analysis of the Biblical name."}
+  ],
+  "blocked_surface_matches": [
+    {"word":"madai","reason":"The only Bible occurrences, GEN10:2 and1CH1:5, are the proper name Madai. Do not project the historical numeral four onto this corpus entry merely because casefolded spelling matches."}
+  ],
+  "quarantined_records": [
+    {"record_id":"Mzieme-648_seventy-1","reason":"hena is mapped to seventy here, but also to seven in Mzieme-646_seven-1 and Matisoff1995 p.226. Quarantined from gloss/POS/IPA proposals pending source correction."}
+  ]
+}
