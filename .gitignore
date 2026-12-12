@@ -1,0 +1,11 @@
+/.local/
+/build/
+/android/local.properties
+/android/.gradle/
+/android/app/build/
+__pycache__/
+.pytest_cache/
+*.keystore
+*.jks
+*.apk
+*.aab

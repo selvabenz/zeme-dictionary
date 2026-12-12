@@ -1,0 +1,337 @@
+[
+  {
+    "file": "01GENZBP.SFM",
+    "bytes": 214440,
+    "sha256": "354f17c690abf0c3ae2bae2e1b720cf5310a13bb954b670e5f30b73ebba43cf1"
+  },
+  {
+    "file": "02EXOZBP.SFM",
+    "bytes": 182511,
+    "sha256": "a3a4459d818deb2f212cef1a13e808996fb6cef429a3899c08e33e24ea7cb374"
+  },
+  {
+    "file": "03LEVZBP.SFM",
+    "bytes": 126872,
+    "sha256": "d3f1302bc1993c84b9284c7ee90a6209d5aa8e4a5c82e071e9f606c50c38ddff"
+  },
+  {
+    "file": "04NUMZBP.SFM",
+    "bytes": 170232,
+    "sha256": "a30e05690c312b5b6d93dc7b2a2c79ad4f2623ebe5849443aeff532c2c16f380"
+  },
+  {
+    "file": "05DEUZBP.SFM",
+    "bytes": 157317,
+    "sha256": "e345ca93f558cebfd59aa4367df9b42787e676eb4b34f710776c127fe90ead43"
+  },
+  {
+    "file": "06JOSZBP.SFM",
+    "bytes": 96502,
+    "sha256": "5d271a71d2b36eff862721a7108f2f9256b64c12290028d5be0c3bc0a9cd8194"
+  },
+  {
+    "file": "07JDGZBP.SFM",
+    "bytes": 100650,
+    "sha256": "600f2973a563af24cca66430803dd72f769568a2ac4dbc5bd81ee704b257ea8d"
+  },
+  {
+    "file": "08RUTZBP.SFM",
+    "bytes": 15442,
+    "sha256": "0f11325d4e51c490f93074238422f4013fc451e94b96234b51969fbd7b8f82f0"
+  },
+  {
+    "file": "091SAZBP.SFM",
+    "bytes": 135156,
+    "sha256": "fed6287e95bd6205ab9ce6cbaf29db429e38a358203d02d879d5a01aaa65318b"
+  },
+  {
+    "file": "102SAZBP.SFM",
+    "bytes": 112367,
+    "sha256": "f01179dc29087a2dc339b991835177f36fd701ac13bbec8a823084b07eb1d4b3"
+  },
+  {
+    "file": "111KIZBP.SFM",
+    "bytes": 133569,
+    "sha256": "6e342f0afdb61e4c4c81d2058f61bd02dc2ed97c21de6a04e07c42639be470c4"
+  },
+  {
+    "file": "122KIZBP.SFM",
+    "bytes": 126566,
+    "sha256": "6128aa362670c9faef47f3acf982981abe40e236ee7b3af71290b7b7705660eb"
+  },
+  {
+    "file": "131CHZBP.SFM",
+    "bytes": 115134,
+    "sha256": "6bf41941d9e7b977cb17cf9106cc06c0e16f43caeff20db994f96723d8a42c09"
+  },
+  {
+    "file": "142CHZBP.SFM",
+    "bytes": 147379,
+    "sha256": "f13363e8f124d538453c78ce888ec264e0f1758a7b2b2f33e2397e4ac69eaa2a"
+  },
+  {
+    "file": "15EZRZBP.SFM",
+    "bytes": 43994,
+    "sha256": "7d9ca471c063f2a2c80ae0a43305bdcd14b06b07c95066aa4b331c72fa0f6f47"
+  },
+  {
+    "file": "16NEHZBP.SFM",
+    "bytes": 59742,
+    "sha256": "2ed3c06649867412694ea097d38c4b21e6f320d2d85cd8e0b051a4c6016fc68b"
+  },
+  {
+    "file": "17ESTZBP.SFM",
+    "bytes": 33095,
+    "sha256": "29a9be544c8b0d38249a6f61fb4b79e9fbea64619d3cb258783d52dfcd73d283"
+  },
+  {
+    "file": "18JOBZBP.SFM",
+    "bytes": 117327,
+    "sha256": "d4ff0fb5dff12b6e6c7924a948212743731396c24554c9c6e25a147ec20a7da4"
+  },
+  {
+    "file": "19PSAZBP.SFM",
+    "bytes": 292407,
+    "sha256": "e0b68fd026d6e970239b80d7cf58aab4733d448b69a163ea7f81c543ba30ce93"
+  },
+  {
+    "file": "20PROZBP.SFM",
+    "bytes": 99916,
+    "sha256": "0cb7a8f649598c18ac8840822818e867be39a4e1c60ad60c570de02e869eece2"
+  },
+  {
+    "file": "21ECCZBP.SFM",
+    "bytes": 34645,
+    "sha256": "746ccef558ce39e47ba4155ea3caf3b5a44d43b1c818cb4a5fab0107ba8a6bdd"
+  },
+  {
+    "file": "22SNGZBP.SFM",
+    "bytes": 20155,
+    "sha256": "d53c4da8228c8a309e9c85017ab2415ad4d518c97848310cc1c28ec8b387460e"
+  },
+  {
+    "file": "23ISAZBP.SFM",
+    "bytes": 232407,
+    "sha256": "52b9bb7b08c3efec7af1603277c364477fbbba4177ea708ac9fde47addaa6b0e"
+  },
+  {
+    "file": "24JERZBP.SFM",
+    "bytes": 246893,
+    "sha256": "1e7278b4d6e60345f2f0b842223c389ded68d7044415a33da391a1033bd84321"
+  },
+  {
+    "file": "25LAMZBP.SFM",
+    "bytes": 21916,
+    "sha256": "8bf5d0d10bb81ace77b6c87580c846e639c78a4d219dd9f92e58f8c2c67e2dbc"
+  },
+  {
+    "file": "26EZKZBP.SFM",
+    "bytes": 214809,
+    "sha256": "cd1b7b6fd2455f9653c92c4942de41085fdfc9f584bdd1f31bb779501679aea9"
+  },
+  {
+    "file": "27DANZBP.SFM",
+    "bytes": 66263,
+    "sha256": "467bef24006c222ce6b46d05876f5b3af07447ec31a3966a88d5d6140c8c6601"
+  },
+  {
+    "file": "28HOSZBP.SFM",
+    "bytes": 35044,
+    "sha256": "af1face2097f5c354aec4803ff84fad32368c9b06e950b2374c631b8e48a37b6"
+  },
+  {
+    "file": "29JOLZBP.SFM",
+    "bytes": 14034,
+    "sha256": "6a945508f15a8dfdba371b32bb9d3a2cd1eafb8cd8b5858092879f68c8b3fc60"
+  },
+  {
+    "file": "30AMOZBP.SFM",
+    "bytes": 27733,
+    "sha256": "d9791e39ae08c59608998107a13cfbb6f811f0c89a6e33fdcd9bae7fc3646aee"
+  },
+  {
+    "file": "31OBAZBP.SFM",
+    "bytes": 4458,
+    "sha256": "315352a04971a828d6c9e6017beb8907b99fd519dcabc09c621573ccd1bb9943"
+  },
+  {
+    "file": "32JONZBP.SFM",
+    "bytes": 8528,
+    "sha256": "18c01a621c884f089b9392c01d3f488222a679ef68258c106110ecc0120c4e83"
+  },
+  {
+    "file": "33MICZBP.SFM",
+    "bytes": 20894,
+    "sha256": "d8c11d12ec9f34910cac1e681e10fcb12ed3a5b62df93728ec199d452d642d2a"
+  },
+  {
+    "file": "34NAMZBP.SFM",
+    "bytes": 8872,
+    "sha256": "0cce96b19a6a7bd17a3e428ca00b56568b3b2cf154bf3469f5ae2324f643274c"
+  },
+  {
+    "file": "35HABZBP.SFM",
+    "bytes": 11043,
+    "sha256": "74f1d233c1978aab79e11c9a69d99ee19191e884a0799cc9318b521ee681347e"
+  },
+  {
+    "file": "36ZEPZBP.SFM",
+    "bytes": 11754,
+    "sha256": "897d46448c208c80471bf5f4a31a102697b7e849e48f15e3e229423842797478"
+  },
+  {
+    "file": "37HAGZBP.SFM",
+    "bytes": 7232,
+    "sha256": "4f46671f3d80a520399a4e67e48f525414633ee4728d2aefa1fd6663946a93bf"
+  },
+  {
+    "file": "38ZECZBP.SFM",
+    "bytes": 38900,
+    "sha256": "83888aff3f8d873d68f2c0a94a363db9ba3d5fb1087d891a8d0e31c7de4802fd"
+  },
+  {
+    "file": "39MALZBP.SFM",
+    "bytes": 11876,
+    "sha256": "03b67cb8ce63e23e3220e042161f767d1f7725fa42fc00f928a938b1b82fd6b3"
+  },
+  {
+    "file": "41MATZBP.SFM",
+    "bytes": 148844,
+    "sha256": "dfa8f952c1332e770ffd9984909ee5f5cdbd007eebfb49a9f86ef23d019fc1ca"
+  },
+  {
+    "file": "42MRKZBP.SFM",
+    "bytes": 94773,
+    "sha256": "b11e647277c20ebe1d5713d8ab5fed0cfb7616fbe118cf9cd2c6cb039519f106"
+  },
+  {
+    "file": "43LUKZBP.SFM",
+    "bytes": 159223,
+    "sha256": "af0e91988659c11c5fe480f2db1153a6ce62456e44263a38809fd99b48469a52"
+  },
+  {
+    "file": "44JHNZBP.SFM",
+    "bytes": 119367,
+    "sha256": "f5fd6ca4c7b2ccd4d683f55994205596836b3098c1a2d9613d2e67a3df51debb"
+  },
+  {
+    "file": "45ACTZBP.SFM",
+    "bytes": 151601,
+    "sha256": "9ad209d3a3315a5a786ba92780bebe45d1faf028505a73440d119866ac51b50b"
+  },
+  {
+    "file": "46ROMZBP.SFM",
+    "bytes": 66102,
+    "sha256": "631240824573ba781b1cafce9b3c97c0586333510ff71799ae06194e46324b90"
+  },
+  {
+    "file": "471COZBP.SFM",
+    "bytes": 62250,
+    "sha256": "8b0dbc5e3f653845076698327c5ca6f288d26409cdc60ef718056928e13e3c6c"
+  },
+  {
+    "file": "482COZBP.SFM",
+    "bytes": 40623,
+    "sha256": "d3be0daa53d9fc4cfab6f3a3466cabc51f5542415a930b5234cfc1cb0023869e"
+  },
+  {
+    "file": "49GALZBP.SFM",
+    "bytes": 21208,
+    "sha256": "ed07aeb5e0101d00651ee42c36226d379804aa0cf806fa66166c13515281aceb"
+  },
+  {
+    "file": "50EPHZBP.SFM",
+    "bytes": 20733,
+    "sha256": "e9b8b1bb928cff67b819815945e4a3117e791a2fd8e4ffb416c10e70981bb39b"
+  },
+  {
+    "file": "51PHPZBP.SFM",
+    "bytes": 14905,
+    "sha256": "2f43a24cb0135f6ab08c6642a3accd65a2efe052cfa780bbbc64b44f6004d4d4"
+  },
+  {
+    "file": "52COLZBP.SFM",
+    "bytes": 14769,
+    "sha256": "28ab39d67fcfab44820ca57e9edb13c26a1cc7f675dbed82f05855c7a8577155"
+  },
+  {
+    "file": "531THZBP.SFM",
+    "bytes": 14169,
+    "sha256": "ce0c75028cdf838b146de42b821ef3b98ae1f62316817ea2696587b05a69968c"
+  },
+  {
+    "file": "542THZBP.SFM",
+    "bytes": 7998,
+    "sha256": "599a47b0e5370fee771721ce0ed134d3b3e7cac0f4fdbe768f4deb37c0bf9166"
+  },
+  {
+    "file": "551TIZBP.SFM",
+    "bytes": 17337,
+    "sha256": "a11dd3883d4e7509cc179cd58431f928341ba3ddbe843e574d1ee222d6d99ca4"
+  },
+  {
+    "file": "562TIZBP.SFM",
+    "bytes": 12477,
+    "sha256": "9b1be194ea806b56a5ed8fd9e307dc8c3dc6925662ab3c96f75b1b3b358dd76e"
+  },
+  {
+    "file": "57TITZBP.SFM",
+    "bytes": 7685,
+    "sha256": "9a13ee563761fd54f4cbdc8d4d23021a1a636317dbbea36d2204398017028077"
+  },
+  {
+    "file": "58PHMZBP.SFM",
+    "bytes": 4060,
+    "sha256": "b369748965031fadd10842db4d02777567197c668d7a9543add7a26bb2b7cf2b"
+  },
+  {
+    "file": "59HEBZBP.SFM",
+    "bytes": 49066,
+    "sha256": "eb69a071d39200caf34b972185ebb4104b1bf86065ffcd028218a9173f370117"
+  },
+  {
+    "file": "60JASZBP.SFM",
+    "bytes": 16924,
+    "sha256": "e0874713c7a18265394abe9eba0551d203a710da18bcddd3b7ccdb2711e3d7df"
+  },
+  {
+    "file": "611PEZBP.SFM",
+    "bytes": 17614,
+    "sha256": "888c558a388d75fa6402f7e0058692fdb84453bdffb421314e56c6d9b7fdd7f2"
+  },
+  {
+    "file": "622PEZBP.SFM",
+    "bytes": 11465,
+    "sha256": "de76343f6443c3b338167c1f88421c59835523795f0ed4b4e5cee048f1b00e46"
+  },
+  {
+    "file": "631JNZBP.SFM",
+    "bytes": 16770,
+    "sha256": "169c741f9b8f9d562b1ba4d9f8ba9ca6daab858abd410a59ce7ca4f8d6ae1e8a"
+  },
+  {
+    "file": "642JNZBP.SFM",
+    "bytes": 2742,
+    "sha256": "a65d38e8ca443ad767d8f6de5cf4e5e50f33978d2aca968c9bf73274213daae9"
+  },
+  {
+    "file": "653JNZBP.SFM",
+    "bytes": 2739,
+    "sha256": "dfefaa36e22dc91ad5bea1ccd605f886f8754892dc12515f0a7e5ed8bb815442"
+  },
+  {
+    "file": "66JUDZBP.SFM",
+    "bytes": 5316,
+    "sha256": "427a73742d99c17b2eed759dca646cc10c1482d7081af08b826ca8ab41f889cd"
+  },
+  {
+    "file": "67REVZBP.SFM",
+    "bytes": 77017,
+    "sha256": "3ea973f4a4a41de3d0c92527a4909639f7b7d825e92a94667e3aca0f85900986"
+  },
+  {
+    "file": "A9GLOZBP.SFM",
+    "bytes": 21952,
+    "sha256": "5ed3e3c7f10d84c21c07b1ca91ba5b4e633024cb3e56ef2dbd379ed6602b8f6a"
+  }
+]

@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'org.zeme.dictionary'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.zeme.dictionary'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0-preview'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDir layout.buildDirectory.dir('dictionaryAssets')
+}
+
+tasks.register('prepareDictionary', Copy) {
+    from '../../data/draft/dictionary.json'
+    into layout.buildDirectory.dir('dictionaryAssets')
+    doFirst {
+        if (!file('../../data/draft/dictionary.json').exists()) {
+            throw new GradleException('Run python -m scripts.prepare_app from the repository root first.')
+        }
+    }
+}
+tasks.named('preBuild').configure { dependsOn 'prepareDictionary' }

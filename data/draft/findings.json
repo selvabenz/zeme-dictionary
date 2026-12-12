@@ -1,0 +1,114 @@
+[
+  {
+    "file": "01GENZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "03LEVZBP.SFM",
+    "line": 439,
+    "issue": "unexpected-cyrillic",
+    "text": "\\v 15 Cingkube pe zamring de pie ncet gai eh реcu herahdi delie rangbeu zie, kedanemene zamring au herah lu. Cide mide lalu kera mateei ge."
+  },
+  {
+    "file": "06JOSZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "07JDGZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "08RUTZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "111KIZBP.SFM",
+    "line": 375,
+    "issue": "unexpected-cyrillic",
+    "text": "\\v 29 Тingmui tingba kerecaki aide kwa bamlo, nang heni cide ha, ‘A zi cika bam zie,’ de ranggai, iciu eh nang n kilabe heni aide lam nreu lwe kie kegai dau kingnei lu kerane."
+  },
+  {
+    "file": "15EZRZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "32JONZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "41MATZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "42MRKZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "43LUKZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "45ACTZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "50EPHZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "51PHPZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "52COLZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "531THZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "542THZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "551TIZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "562TIZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "57TITZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "59HEBZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "60JASZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "631JNZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "642JNZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "653JNZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "66JUDZBP.SFM",
+    "issue": "English-template-header"
+  },
+  {
+    "file": "67REVZBP.SFM",
+    "issue": "English-template-header"
+  }
+]

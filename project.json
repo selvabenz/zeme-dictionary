@@ -1,0 +1,21 @@
+{
+  "name": "Zeme Dictionary",
+  "languages": {"vernacular": "nzm", "definitions": ["en", "hi"]},
+  "audience": "Zeme community in Nagaland",
+  "release_channel": "downloadable Android APK first",
+  "publisher": null,
+  "linguistic_reviewers": [],
+  "bible_source": {
+    "local_path": "D:\\Zeme",
+    "attribution_observed": "Benreu Bible Project -Zeme (GLO header)",
+    "edition_and_copyright_notice": "Awaiting exact attribution from project owner",
+    "permission": {
+      "status": "confirmed-by-project-owner",
+      "date": "2026-12-12",
+      "scope": "Publish extracted dictionary words and Bible example sentences in the public dictionary and Android app",
+      "evidence": "Project owner answered: Yes, including Bible example sentences"
+    }
+  },
+  "linguistic_status": "Extracted candidates; English and Hindi meanings not yet reviewed",
+  "distribution_status": "Community review preview; not a completed trilingual dictionary"
+}
